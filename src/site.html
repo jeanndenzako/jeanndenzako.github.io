@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{URL}}">
+<link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/">
+<link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/">
+<link rel="alternate" hreflang="x-default" href="https://jeanndenzako.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="The Policy Vector">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:locale" content="{{LOCALE}}">
+<meta property="og:image" content="https://jeanndenzako.github.io/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HollyEude">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Jean Ndenzako","jobTitle":"Senior Development Economist","url":"https://jeanndenzako.github.io/","address":{"@type":"PostalAddress","addressLocality":"Ottawa","addressCountry":"CA"},"knowsLanguage":["en","fr","rn","sw"],"knowsAbout":["Public financial management","Macroeconomics","Labour markets","Structural transformation","Burundi","East African Community"],"sameAs":["https://www.linkedin.com/in/jean-ndenzako-a63949217/","https://x.com/HollyEude","https://github.com/jeanndenzako"]}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23004C97'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='21' fill='%23fff'%3EPV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1622);--ink:light-dark(#14212e,#e6edf5);--mute:light-dark(#51606f,#9fb0c2);--blue:light-dark(#004C97,#6aa8ea);--deep:light-dark(#004C97,#06305c);--org:#E87722;--soft:light-dark(#eef4fa,#112235);--line:light-dark(#d5dfe9,#22364c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-weight:800}h2{font-size:clamp(30px,4vw,44px);color:var(--blue)}h3{font-size:19px;font-weight:700;line-height:1.3}
+a{color:var(--blue)}p{margin:0 0 1em;max-width:68ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:18px;margin-right:auto}
+.logo svg{flex:none;display:block}
+.logo .rule{flex:none;width:2px;height:30px;background:#E87722}
+.logo .word{font:400 17px/1 Georgia,"Times New Roman",serif;letter-spacing:.16em;white-space:nowrap}
+@media(max-width:400px){.logo .word{font-size:15px;letter-spacing:.1em}}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 10px;border-radius:6px}
+nav a:hover{background:rgba(255,255,255,.12)}
+.lang{display:flex;border:1px solid rgba(255,255,255,.5);border-radius:8px;overflow:hidden}
+.lang a{display:inline-flex;align-items:center;justify-content:center;font:600 14px "Public Sans",sans-serif;color:#fff;text-decoration:none;padding:0 12px;min-height:40px;min-width:44px}
+.lang a[aria-current=page]{background:#fff;color:#004C97}
+button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+@media(max-width:760px){nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px}nav a{flex:none}}
+</style>
+<header>
+ <div class="wrap">
+  <a class="logo" href="{{HOME}}" aria-label="The Policy Vector, home">
+   <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#fff"/><text x="20" y="28" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="21" fill="#004C97">PV</text></svg>
+   <span class="rule" aria-hidden="true"></span>
+   <span class="word">POLICY VECTOR</span>
+  </a>
+  <nav aria-label="Main">
+   <a href="#about"><span class="en">About</span><span class="fr">Profil</span></a>
+   <a href="#expertise"><span class="en">Expertise</span><span class="fr">Expertise</span></a>
+   <a href="#services"><span class="en">Services</span><span class="fr">Services</span></a>
+   <a href="#research"><span class="en">Research</span><span class="fr">Recherche</span></a>
+   <a href="#commentary"><span class="en">Commentary</span><span class="fr">Analyses</span></a>
+   <a href="#contact"><span class="en">Contact</span><span class="fr">Contact</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+   <a id="to-en" href="/" hreflang="en" lang="en" {{EN_CUR}}>EN</a><a id="to-fr" href="/fr/" hreflang="fr" lang="fr" {{FR_CUR}}>FR</a>
+  </div>
+ </div>
+</header>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-top:clamp(32px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:.25em}
+.role{font-size:clamp(18px,2vw,22px);font-weight:600;color:#ffd2b0;margin-bottom:1em}
+.hero p{color:#e3ecf6;font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:700;text-decoration:none}
+.btn.o{background:var(--org);color:#fff}.btn.w{border:2px solid #fff;color:#fff}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero band" id="top">
+ <div class="wrap">
+  <div>
+   <h1>Jean Ndenzako</h1>
+   <div class="role"><span class="en">Senior development economist, independent researcher and international consultant</span><span class="fr">Économiste principal du développement, chercheur indépendant et consultant international</span></div>
+   <p class="en">Twenty years of policy work at the World Bank, the African Development Bank and the ILO, now turned into independent research on public finance, jobs and growth in Burundi, the East African Community and Sub-Saharan Africa.</p>
+   <p class="fr">Vingt ans de travail sur les politiques publiques à la Banque mondiale, à la Banque africaine de développement et à l'OIT, mis aujourd'hui au service d'une recherche indépendante sur les finances publiques, l'emploi et la croissance au Burundi, dans la Communauté d'Afrique de l'Est et en Afrique subsaharienne.</p>
+   <div class="cta">
+    <a class="btn o" href="#research"><span class="en">Read the research</span><span class="fr">Lire les travaux</span></a>
+    <a class="btn w" href="#services"><span class="en">Work with me</span><span class="fr">Travailler avec moi</span></a>
+   </div>
+  </div>
+  <svg viewBox="0 0 520 400" role="img" aria-label="Illustration: a chart in which data points rise towards an arrow labelled Policy">
+   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E87722" stop-opacity=".35"/><stop offset="1" stop-color="#E87722" stop-opacity="0"/></linearGradient></defs>
+   <rect x="36" y="44" width="468" height="340" rx="16" fill="#002f5f" opacity=".6"/>
+   <rect x="20" y="28" width="468" height="340" rx="16" fill="#ffffff"/>
+   <g stroke="#e3e9f0" stroke-width="1.5"><line x1="60" y1="100" x2="460" y2="100"/><line x1="60" y1="160" x2="460" y2="160"/><line x1="60" y1="220" x2="460" y2="220"/><line x1="60" y1="280" x2="460" y2="280"/></g>
+   <line x1="60" y1="320" x2="460" y2="320" stroke="#9aa9b8" stroke-width="2"/>
+   <g fill="#cfe0f1"><rect x="78" y="262" width="34" height="58" rx="3"/><rect x="134" y="240" width="34" height="80" rx="3"/><rect x="190" y="250" width="34" height="70" rx="3"/><rect x="246" y="214" width="34" height="106" rx="3"/><rect x="302" y="196" width="34" height="124" rx="3"/><rect x="358" y="170" width="34" height="150" rx="3"/></g>
+   <path d="M95 250 C140 236 160 238 207 228 S270 196 319 176 S380 132 430 92 L430 320 L95 320Z" fill="url(#g)"/>
+   <path d="M95 250 C140 236 160 238 207 228 S270 196 319 176 S380 132 430 92" fill="none" stroke="#004C97" stroke-width="5" stroke-linecap="round"/>
+   <g fill="#004C97"><circle cx="95" cy="250" r="7"/><circle cx="207" cy="228" r="7"/><circle cx="319" cy="176" r="7"/></g>
+   <path d="M404 80 L442 82 L432 118" fill="none" stroke="#E87722" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle cx="430" cy="92" r="9" fill="#E87722"/>
+   <text class="en" x="60" y="68" font-family="Public Sans,sans-serif" font-weight="800" font-size="20" fill="#14212e">From evidence to policy</text><text class="fr" x="60" y="68" font-family="Public Sans,sans-serif" font-weight="800" font-size="20" fill="#14212e">Des données à la décision</text>>
+   <text class="en" x="80" y="292" font-family="Public Sans,sans-serif" font-weight="700" font-size="14" fill="#004C97">Data</text><text class="fr" x="80" y="292" font-family="Public Sans,sans-serif" font-weight="700" font-size="14" fill="#004C97">Données</text>>
+   <text class="en" x="292" y="160" font-family="Public Sans,sans-serif" font-weight="700" font-size="14" fill="#004C97">Analysis</text><text class="fr" x="292" y="160" font-family="Public Sans,sans-serif" font-weight="700" font-size="14" fill="#004C97">Analyse</text>>
+   <text class="en" x="360" y="72" font-family="Public Sans,sans-serif" font-weight="800" font-size="16" fill="#E87722">Policy</text><text class="fr" x="360" y="72" font-family="Public Sans,sans-serif" font-weight="800" font-size="16" fill="#E87722">Politique</text>>
+  </svg>
+ </div>
+</section>
+
+<style>
+.facts{background:var(--soft);padding-block:clamp(28px,4vw,48px)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.facts b{display:block;font-size:clamp(34px,4.5vw,52px);line-height:1;color:var(--blue);font-weight:800}
+.facts b i{font-style:normal;color:var(--org)}
+.facts span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band facts" aria-label="Key facts">
+ <div class="wrap">
+  <div><b>20<i>+</i></b><span class="en">years in multilateral institutions</span><span class="fr">ans dans des institutions multilatérales</span></div>
+  <div><b>3</b><span class="en">World Bank, AfDB, ILO</span><span class="fr">Banque mondiale, BAD, OIT</span></div>
+  <div><b>4</b><span class="en">working languages</span><span class="fr">langues de travail</span></div>
+  <div><b>1</b><span class="en">university co-founded in Burundi</span><span class="fr">université cofondée au Burundi</span></div>
+ </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.path{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.path li{position:relative;padding:0 0 18px 22px}
+.path li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--blue)}
+.path li:first-child::before{background:var(--org)}
+.path strong{display:block}.path span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+ <div class="wrap">
+  <div>
+   <h2><span class="en">About</span><span class="fr">Profil</span></h2>
+   <p class="en">I am an economist with more than two decades at major multilateral institutions, where I worked as a Senior Economist at the World Bank, the African Development Bank and the International Labour Organization. Before that I taught economics at the University of Burundi, and I later co-founded a private university in Burundi.</p>
+   <p class="fr">Je suis économiste et j'ai passé plus de vingt ans dans de grandes institutions multilatérales, comme économiste principal à la Banque mondiale, à la Banque africaine de développement et à l'Organisation internationale du Travail. J'ai auparavant enseigné l'économie à l'Université du Burundi, puis cofondé une université privée au Burundi.</p>
+   <p class="en">Today I work as an independent researcher and international consultant under the Policy Vector name, from Ottawa, Canada. My work sits where data meets decisions: public financial management, labour markets, structural transformation and macroeconomic governance, with a long-standing focus on Burundi and the Great Lakes region.</p>
+   <p class="fr">Je travaille aujourd'hui comme chercheur indépendant et consultant international sous le nom Policy Vector, depuis Ottawa, au Canada. Mon travail se situe là où les données rencontrent les décisions : gestion des finances publiques, marchés du travail, transformation structurelle et gouvernance macroéconomique, avec un intérêt de longue date pour le Burundi et la région des Grands Lacs.</p>
+   <p class="en">I write in English and French, and also work in Kirundi and Swahili.</p>
+   <p class="fr">J'écris en français et en anglais, et je travaille aussi en kirundi et en swahili.</p>
+  </div>
+  <ol class="path" aria-label="Career">
+   <li><strong>Policy Vector</strong><span class="en">Independent researcher and international consultant</span><span class="fr">Chercheur indépendant et consultant international</span></li>
+   <li><strong><span class="en">World Bank</span><span class="fr">Banque mondiale</span></strong><span class="en">Senior Economist</span><span class="fr">Économiste principal</span></li>
+   <li><strong><span class="en">African Development Bank</span><span class="fr">Banque africaine de développement</span></strong><span class="en">Senior Economist</span><span class="fr">Économiste principal</span></li>
+   <li><strong><span class="en">International Labour Organization</span><span class="fr">Organisation internationale du Travail</span></strong><span class="en">Senior Economist</span><span class="fr">Économiste principal</span></li>
+   <li><strong><span class="en">University of Burundi</span><span class="fr">Université du Burundi</span></strong><span class="en">Professor of economics</span><span class="fr">Professeur d'économie</span></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.exp{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:12px}
+.grid div{border-top:3px solid var(--blue);padding-top:16px}
+.grid p{color:var(--mute);font-size:16px;margin:0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band exp" id="expertise">
+ <div class="wrap">
+  <h2><span class="en">Areas of expertise</span><span class="fr">Domaines d'expertise</span></h2>
+  <div class="grid">
+   <div><h3><span class="en">Public financial management</span><span class="fr">Gestion des finances publiques</span></h3><p class="en">Budgets, revenue performance, tax elasticity and buoyancy, public expenditure reviews and fiscal space.</p><p class="fr">Budgets, performance des recettes, élasticité fiscale, revues des dépenses publiques et espace budgétaire.</p></div>
+   <div><h3><span class="en">Debt and macro frameworks</span><span class="fr">Dette et cadrage macroéconomique</span></h3><p class="en">Debt dynamics and sustainability, output gaps, inflation and exchange-rate pass-through.</p><p class="fr">Dynamique et soutenabilité de la dette, écart de production, inflation et transmission du taux de change.</p></div>
+   <div><h3><span class="en">Labour markets and jobs</span><span class="fr">Marché du travail et emploi</span></h3><p class="en">Youth employment, school-to-work transitions, informality and the gap between low unemployment and good jobs.</p><p class="fr">Emploi des jeunes, transition école-emploi, informalité et décalage entre faible chômage et emplois de qualité.</p></div>
+   <div><h3><span class="en">Structural transformation</span><span class="fr">Transformation structurelle</span></h3><p class="en">Premature deindustrialisation, firm productivity and the infrastructure constraints facing African economies.</p><p class="fr">Désindustrialisation précoce, productivité des entreprises et contraintes d'infrastructure des économies africaines.</p></div>
+   <div><h3><span class="en">Institutions and governance</span><span class="fr">Institutions et gouvernance</span></h3><p class="en">Corruption control and growth, inclusive versus extractive institutions, political economy of Burundi.</p><p class="fr">Maîtrise de la corruption et croissance, institutions inclusives et extractives, économie politique du Burundi.</p></div>
+   <div><h3><span class="en">Data and visualisation</span><span class="fr">Données et visualisation</span></h3><p class="en">Reproducible analysis in R, econometrics on panel and survey data, publication-quality charts and tables.</p><p class="fr">Analyse reproductible sous R, économétrie sur données de panel et d'enquête, graphiques et tableaux de qualité publication.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.svc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px);align-items:start}
+.svc dl{margin:0;display:grid;gap:0}
+.svc dt{font-weight:700;font-size:19px;padding-top:18px;border-top:1px solid var(--line)}
+.svc dt:first-child{border-top:0;padding-top:0}
+.svc dd{margin:4px 0 18px;color:var(--mute);font-size:16px;max-width:62ch}
+.svc .btn.o{margin-top:8px}
+@media(max-width:820px){.svc .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band svc" id="services">
+ <div class="wrap">
+  <div>
+   <h2><span class="en">Advisory and consulting</span><span class="fr">Conseil et expertise</span></h2>
+   <p class="en">I take on assignments for governments, development partners, consulting firms and research institutions, either as an individual expert or as part of a team. Work can be delivered in English or French.</p>
+   <p class="fr">J'interviens pour des administrations, des partenaires au développement, des cabinets de conseil et des institutions de recherche, comme expert individuel ou au sein d'une équipe. Les livrables peuvent être rédigés en français ou en anglais.</p>
+   <a class="btn o" href="#contact"><span class="en">Request a consultation</span><span class="fr">Demander une consultation</span></a>
+  </div>
+  <dl>
+   <dt><span class="en">Fiscal and macroeconomic analysis</span><span class="fr">Analyse budgétaire et macroéconomique</span></dt>
+   <dd><span class="en">Public expenditure reviews, revenue analysis, fiscal space, debt sustainability, macro-fiscal frameworks and PFM diagnostics.</span><span class="fr">Revues des dépenses publiques, analyse des recettes, espace budgétaire, soutenabilité de la dette, cadrages macro-budgétaires et diagnostics de la GFP.</span></dd>
+   <dt><span class="en">Jobs, skills and labour markets</span><span class="fr">Emploi, compétences et marché du travail</span></dt>
+   <dd><span class="en">Labour-market diagnostics from survey microdata, youth employment, school-to-work transitions and the financing of skills and TVET programmes.</span><span class="fr">Diagnostics du marché du travail à partir de microdonnées d'enquête, emploi des jeunes, transition école-emploi et financement de la formation technique et professionnelle.</span></dd>
+   <dt><span class="en">Project preparation and evaluation</span><span class="fr">Préparation et évaluation de projets</span></dt>
+   <dd><span class="en">Design of donor-funded projects, results frameworks and M&amp;E systems, completion reviews and evaluations.</span><span class="fr">Conception de projets financés par les bailleurs, cadres de résultats et systèmes de suivi-évaluation, rapports d'achèvement et évaluations.</span></dd>
+   <dt><span class="en">Quantitative research and data</span><span class="fr">Recherche quantitative et données</span></dt>
+   <dd><span class="en">Applied econometrics, reproducible analysis in R, publication-quality charts and tables, and training for analytical teams.</span><span class="fr">Économétrie appliquée, analyses reproductibles sous R, graphiques et tableaux de qualité publication, et formation d'équipes d'analystes.</span></dd>
+  </dl>
+ </div>
+</section>
+
+<style>
+.papers{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}
+.papers li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px}
+.tag{grid-row:span 2;align-self:start;font-size:13px;font-weight:700;color:#fff;background:var(--blue);border-radius:4px;padding:2px 8px;margin-top:3px}
+.tag.fr-t{background:var(--org)}
+.papers h3{margin:0 0 4px}.papers p{margin:0;color:var(--mute);font-size:15px}
+.papers a{font-weight:700}
+.papers h3 a{color:inherit;text-decoration:none}.papers h3 a:hover{color:var(--blue);text-decoration:underline}
+.papers .dl{display:block;margin-top:6px;font-size:15px}
+.papers .meta{display:block;margin-top:4px;font-size:14px;color:var(--mute)}
+.sub{margin-top:clamp(32px,4vw,48px);font-size:22px;color:var(--ink)}
+#wip .tag{background:var(--mute)}
+@media(max-width:820px){.papers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research">
+ <div class="wrap">
+  <h2><span class="en">Research and working papers</span><span class="fr">Recherche et documents de travail</span></h2>
+  <p class="en">Applied work on Burundi, the EAC and Africa, written to inform policy. Papers marked FR are in French.</p>
+  <p class="fr">Travaux appliqués sur le Burundi, la CAE et l'Afrique, pensés pour éclairer les politiques publiques. Les documents marqués FR sont en français.</p>
+  <ul class="papers" id="papers"></ul>
+  <h3 class="sub"><span class="en">In progress</span><span class="fr">En cours</span></h3>
+  <ul class="papers" id="wip"></ul>
+ </div>
+</section>
+
+<style>
+.com{background:var(--soft)}
+.series{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);margin-top:12px}
+.series div{background:var(--bg);border-radius:12px;padding:22px 24px}
+.series p{margin:0;color:var(--mute);font-size:16px}
+.series small{display:block;margin-top:10px;font-weight:700;color:var(--org);font-size:14px}
+@media(max-width:700px){.series{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band com" id="commentary">
+ <div class="wrap">
+  <h2><span class="en">Commentary and visualisations</span><span class="fr">Analyses et visualisations</span></h2>
+  <p class="en">Short, chart-led pieces published on LinkedIn and X, in English and French.</p>
+  <p class="fr">Des analyses courtes, construites autour de graphiques, publiées sur LinkedIn et X, en français et en anglais.</p>
+  <div class="series">
+   <div><h3><span class="en">SDG progress: Africa and the world</span><span class="fr">ODD : l'Afrique face au monde</span></h3><p class="en">A series tracking the Sustainable Development Goals since 2015, from decent work and poverty to education, gender, industry and energy.</p><p class="fr">Une série qui suit les Objectifs de développement durable depuis 2015 : travail décent, pauvreté, éducation, genre, industrie et énergie.</p><small><span class="en">Series</span><span class="fr">Série</span></small></div>
+   <div><h3><span class="en">Low unemployment, scarce good jobs</span><span class="fr">Faible chômage, rares emplois décents</span></h3><p class="en">Why headline unemployment misleads in Africa, compared across the regional economic communities.</p><p class="fr">Pourquoi le taux de chômage induit en erreur en Afrique, comparé entre communautés économiques régionales.</p><small><span class="en">Series</span><span class="fr">Série</span></small></div>
+   <div><h3><span class="en">Burundi prices and inflation</span><span class="fr">Prix et inflation au Burundi</span></h3><p class="en">Regular charts on the consumer price index, turning official releases into readable graphics.</p><p class="fr">Graphiques réguliers sur l'indice des prix à la consommation, à partir des publications officielles.</p><small><span class="en">Tracker</span><span class="fr">Suivi</span></small></div>
+   <div><h3><span class="en">Public debt and governance in the EAC</span><span class="fr">Dette publique et gouvernance dans la CAE</span></h3><p class="en">Charts on Burundi's public debt, governance indicators and income per head across East Africa.</p><p class="fr">Graphiques sur la dette publique du Burundi, les indicateurs de gouvernance et le revenu par habitant en Afrique de l'Est.</p><small><span class="en">Charts</span><span class="fr">Graphiques</span></small></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{background:var(--deep);color:#fff}
+.contact h2{color:#fff}
+.contact p{color:#e3ecf6}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px}
+.links a{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:8px;background:#fff;color:#004C97;font-weight:700;text-decoration:none}
+.links a svg{flex:none}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <h2><span class="en">Get in touch</span><span class="fr">Me contacter</span></h2>
+  <p class="en">Available for consultancies, technical assistance, research collaborations and speaking, in English or French. Based in Ottawa, Canada, working with clients in Africa and beyond.</p>
+  <p class="fr">Disponible pour des consultations, de l'assistance technique, des collaborations de recherche et des interventions, en français ou en anglais. Basé à Ottawa, au Canada, je travaille avec des clients en Afrique et ailleurs.</p>
+  <div class="links">
+   <a rel="me" href="https://www.linkedin.com/in/jean-ndenzako-a63949217/"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#004C97"/><path fill="#fff" d="M5.5 9.5h3v9h-3zM7 5a1.7 1.7 0 110 3.4A1.7 1.7 0 017 5zm3.5 4.5h2.9v1.3c.4-.8 1.4-1.5 2.9-1.5 3 0 3.6 2 3.6 4.6v4.6h-3v-4c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.1h-3z"/></svg>LinkedIn</a>
+   <a rel="me" href="https://x.com/HollyEude"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#14212e"/><path fill="#fff" d="M6 6h3.3l3 4.2L16 6h1.8l-4.7 5.4L18.3 18H15l-3.2-4.5L7.8 18H6l5-5.7z"/></svg>X · @HollyEude</a>
+  </div>
+ </div>
+</section>
+<footer>
+ <div class="wrap">
+  <span>© 2026 Jean Ndenzako · The Policy Vector</span>
+  <span>jeanndenzako.github.io</span>
+ </div>
+</footer>
+
+<script>
+{
+const P=[
+ {t:"Short Memory, Fast Pass-Through: Inflation and the Exchange Rate in Burundi, 1966–2024",en:"How quickly exchange-rate shocks reach prices, and how long inflation lingers.",fr:"La vitesse à laquelle les chocs de change atteignent les prix et la persistance de l'inflation.",l:"EN",u:[["/papers/burundi-inflation-pass-through.pdf"]],n:16},
+ {t:"When Unemployment Is the Wrong Signal: Youth Labor Markets and Output in the East African Community",en:"Why youth unemployment says little about slack in East African economies.",fr:"Pourquoi le chômage des jeunes renseigne mal sur la conjoncture en Afrique de l'Est.",l:"EN",u:[["/papers/eac-youth-unemployment-output.pdf"]],n:20},
+ {t:"Après le verdict de la Cour de l'EAC, peut-on encore parler de putschistes ? Pour une économie politique de la réconciliation burundaise",en:"The EACJ third-term ruling and the economics of reconciliation in Burundi.",fr:"L'arrêt de la CJEA sur le troisième mandat et l'économie de la réconciliation au Burundi.",l:"FR",u:[["/papers/verdict-cjea-amnistie-burundi.pdf"]],n:15},
+ {t:"Corruption Control and Conditional Convergence: Evidence for Africa and the East African Community, 2016–2025",en:"Barro-type growth regressions linking governance to growth, 2016 to 2025.",fr:"Régressions de croissance à la Barro reliant gouvernance et croissance, 2016 à 2025.",l:"EN · FR",u:[["/papers/corruption-control-convergence-en.pdf","EN"],["/papers/maitrise-corruption-convergence-fr.pdf","FR"]],n:16},
+ {t:"Women's Economic Inclusion and GDP per Capita Growth in East Africa",en:"Panel evidence on women's labour-market inclusion and income growth.",fr:"Données de panel sur l'inclusion économique des femmes et la croissance du revenu.",l:"EN"},
+ {t:"Two Doors Out of School: Destination-Specific Hazards and the School-to-Work Transition in Benin",en:"How fast young Beninese leaving school move into wage work or into own-account and family work.",fr:"La vitesse à laquelle les jeunes Béninois sortis de l'école accèdent à l'emploi salarié ou au travail indépendant et familial.",l:"EN",u:[["/papers/benin-school-to-work.pdf"]],n:23},
+ {t:"The Infrastructure Tax on Burundian Firms: Transport, Power, and the Scale of Self-Generation",en:"Evidence from the 2025 World Bank Enterprise Survey on binding constraints for firms.",fr:"Les contraintes des entreprises selon l'enquête Entreprises 2025 de la Banque mondiale.",l:"EN",u:[["/papers/burundi-infrastructure-tax.pdf"]],n:14},
+ {t:"L'écart de production peut-il guider la politique monétaire au Burundi ? Chocs d'offre et inflation, 1960-2024",en:"Output gap, supply shocks and inflation in Burundi.",fr:"Écart de production, chocs d'offre et inflation au Burundi.",l:"FR",u:[["/papers/ecart-production-burundi.pdf"]],n:32},
+ {t:"Premature Deindustrialisation in Sub-Saharan Africa",en:"Why manufacturing peaks early and low in African economies.",fr:"Pourquoi l'industrie culmine tôt et bas dans les économies africaines.",l:"EN"},
+ {t:"Croissance confisquée",en:"Book in progress on Burundi's development through the lens of inclusive and extractive institutions.",fr:"Livre en préparation sur le développement du Burundi au prisme des institutions inclusives et extractives.",l:"FR"}
+];
+const L=document.documentElement.lang==='fr'?'fr':'en';
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const lk=(u,inner)=>`<a href="${u}" target="_blank" rel="noopener">${inner}</a>`;
+const row=p=>{
+ const title=p.u?lk(p.u[0][0],esc(p.t)):esc(p.t);
+ const meta=p.u?`<span class="meta">${L==='fr'?'Document de travail, '+p.n+' pages':'Working paper, '+p.n+' pages'}</span>`:'';
+ const pdf=p.u?`<span class="dl">`+p.u.map(([u,lab])=>lk(u,(L==='fr'?'Lire le PDF':'Read the PDF')+(lab?' ('+lab+')':''))).join(', ')+`</span>`:'';
+ return `<li><span class="tag${p.l==='FR'?' fr-t':''}">${p.l}</span><div><h3>${title}</h3><p>${esc(p[L])}</p>${meta}${pdf}</div></li>`;};
+document.getElementById('papers').innerHTML=P.filter(p=>p.u).map(row).join('');
+document.getElementById('wip').innerHTML=P.filter(p=>!p.u).map(row).join('');
+// keep the reader's place when switching language
+for(const a of document.querySelectorAll('.lang a'))a.addEventListener('click',()=>{if(location.hash)a.href=a.getAttribute('href')+location.hash;});
+}
+</script>
+</body>
+</html>
