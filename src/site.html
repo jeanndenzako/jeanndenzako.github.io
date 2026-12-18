@@ -68,6 +68,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset
    <a href="#about"><span class="en">About</span><span class="fr">Profil</span></a>
    <a href="#expertise"><span class="en">Expertise</span><span class="fr">Expertise</span></a>
    <a href="#services"><span class="en">Services</span><span class="fr">Services</span></a>
+   <a href="#briefs"><span class="en">Briefs</span><span class="fr">Notes</span></a>
    <a href="#research"><span class="en">Research</span><span class="fr">Recherche</span></a>
    <a href="#commentary"><span class="en">Commentary</span><span class="fr">Analyses</span></a>
    <a href="#contact"><span class="en">Contact</span><span class="fr">Contact</span></a>
@@ -235,6 +236,38 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset
 #wip .tag{background:var(--mute)}
 @media(max-width:820px){.papers{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.briefs{background:var(--soft)}
+.brief{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:center;background:var(--bg);border-radius:12px;padding:clamp(18px,3vw,30px);margin-top:12px}
+.brief img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px}
+.brief .k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--org)}
+.brief h3{font-size:clamp(21px,2.4vw,27px);margin:.3em 0 .4em}.brief h3 a{color:var(--blue);text-decoration:none}.brief h3 a:hover{text-decoration:underline}
+.brief p{color:var(--mute);font-size:16px}
+.brief .acts{display:flex;flex-wrap:wrap;gap:10px 18px;font-weight:700;font-size:15px}
+@media(max-width:820px){.brief{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band briefs" id="briefs">
+ <div class="wrap">
+  <h2><span class="en">Policy briefs</span><span class="fr">Notes d’orientation</span></h2>
+  <p class="en">Short, data-led briefs on jobs, public finance and growth in Africa, published in English and French.</p>
+  <p class="fr">Des notes courtes, fondées sur les données, sur l’emploi, les finances publiques et la croissance en Afrique, publiées en français et en anglais.</p>
+  <article class="brief">
+   <a class="en" href="/briefs/women-in-management/"><img src="/briefs/women-in-management/img/fig2_parl_mgmt_imf.png" alt="Chart: women's share of seats in parliament against their share of senior and middle management, 139 countries" loading="lazy"></a>
+   <a class="fr" href="/fr/notes/femmes-encadrement/"><img src="/fr/notes/femmes-encadrement/img/fig2_parl_mgmt_imf_fr.png" alt="Graphique : part des femmes au parlement et dans l’encadrement supérieur et intermédiaire, 139 pays" loading="lazy"></a>
+   <div>
+    <div class="k"><span class="en">Policy brief No. 2026/01 · 18 December 2026</span><span class="fr">Note d’orientation n° 2026/01 · 18 décembre 2026</span></div>
+    <h3><a class="en" href="/briefs/women-in-management/">Qualified but passed over: women in management, 2000–2025</a><a class="fr" href="/fr/notes/femmes-encadrement/">Qualifiées mais écartées : les femmes dans l’encadrement, 2000–2025</a></h3>
+    <p class="en">Women hold 31% of management jobs worldwide, up 6.5 points since 2000. Their seats in parliament doubled over the same period, yet countries with more women MPs do not have more women managers.</p>
+    <p class="fr">Les femmes occupent 31 % des postes de direction dans le monde, soit 6,5 points de plus qu’en 2000. Leur part au parlement a doublé sur la même période, mais les pays qui comptent plus de députées ne comptent pas plus de femmes cadres.</p>
+    <div class="acts">
+     <a class="en" href="/briefs/women-in-management/">Read the brief</a><a class="en" href="/briefs/PV-brief-2026-01-women-in-management.pdf" target="_blank" rel="noopener">PDF (EN)</a><a class="en" href="/fr/notes/femmes-encadrement/" hreflang="fr">Version française</a>
+     <a class="fr" href="/fr/notes/femmes-encadrement/">Lire la note</a><a class="fr" href="/fr/notes/PV-note-2026-01-femmes-encadrement.pdf" target="_blank" rel="noopener">PDF (FR)</a><a class="fr" href="/briefs/women-in-management/" hreflang="en">English version</a>
+    </div>
+   </div>
+  </article>
+ </div>
+</section>
+
 <section class="band" id="research">
  <div class="wrap">
   <h2><span class="en">Research and working papers</span><span class="fr">Recherche et documents de travail</span></h2>

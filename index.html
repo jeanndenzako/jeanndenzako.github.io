@@ -68,6 +68,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset
 <a href="#about"><span>About</span></a>
 <a href="#expertise"><span>Expertise</span></a>
 <a href="#services"><span>Services</span></a>
+<a href="#briefs"><span>Briefs</span></a>
 <a href="#research"><span>Research</span></a>
 <a href="#commentary"><span>Commentary</span></a>
 <a href="#contact"><span>Contact</span></a>
@@ -229,6 +230,37 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset
 #wip .tag{background:var(--mute)}
 @media(max-width:820px){.papers{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.briefs{background:var(--soft)}
+.brief{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:center;background:var(--bg);border-radius:12px;padding:clamp(18px,3vw,30px);margin-top:12px}
+.brief img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px}
+.brief .k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--org)}
+.brief h3{font-size:clamp(21px,2.4vw,27px);margin:.3em 0 .4em}.brief h3 a{color:var(--blue);text-decoration:none}.brief h3 a:hover{text-decoration:underline}
+.brief p{color:var(--mute);font-size:16px}
+.brief .acts{display:flex;flex-wrap:wrap;gap:10px 18px;font-weight:700;font-size:15px}
+@media(max-width:820px){.brief{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band briefs" id="briefs">
+<div class="wrap">
+<h2><span>Policy briefs</span></h2>
+<p>Short, data-led briefs on jobs, public finance and growth in Africa, published in English and French.</p>
+
+<article class="brief">
+<a href="/briefs/women-in-management/"><img alt="Chart: women's share of seats in parliament against their share of senior and middle management, 139 countries" loading="lazy" src="/briefs/women-in-management/img/fig2_parl_mgmt_imf.png"/></a>
+
+<div>
+<div class="k"><span>Policy brief No. 2026/01 · 18 December 2026</span></div>
+<h3><a href="/briefs/women-in-management/">Qualified but passed over: women in management, 2000–2025</a></h3>
+<p>Women hold 31% of management jobs worldwide, up 6.5 points since 2000. Their seats in parliament doubled over the same period, yet countries with more women MPs do not have more women managers.</p>
+
+<div class="acts">
+<a href="/briefs/women-in-management/">Read the brief</a><a href="/briefs/PV-brief-2026-01-women-in-management.pdf" rel="noopener" target="_blank">PDF (EN)</a><a href="/fr/notes/femmes-encadrement/" hreflang="fr">Version française</a>
+
+</div>
+</div>
+</article>
+</div>
+</section>
 <section class="band" id="research">
 <div class="wrap">
 <h2><span>Research and working papers</span></h2>

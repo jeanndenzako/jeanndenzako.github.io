@@ -6,3 +6,4 @@ Personal website of Jean Ndenzako (The Policy Vector), served by GitHub Pages.
 - `python3 tools/build.py` (needs `pip install beautifulsoup4`) writes the English page `index.html` and the French page `fr/index.html`. Commit all three.
 - Papers live in `papers/` and are listed in the `const P=[...]` array near the end of `src/site.html`. A paper without a `u:` link appears under "In progress".
 - `assets/og-card.png` is the preview image shown when the site is shared on LinkedIn or X.
+- Policy briefs: PDFs and charts live in `briefs/` (English) and `fr/notes/` (French). Each brief is one entry in `BRIEFS` in `tools/build_briefs.py`; run `python3 tools/build_briefs.py` to write its two web pages, and add a card to the `#briefs` section of `src/site.html`.
