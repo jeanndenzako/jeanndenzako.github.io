@@ -2,14 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
  <url><loc>https://jeanndenzako.github.io/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/></url>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/>
+ </url>
  <url><loc>https://jeanndenzako.github.io/fr/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/></url>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/>
+ </url>
  <url><loc>https://jeanndenzako.github.io/briefs/women-in-management/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/women-in-management/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/femmes-encadrement/"/></url>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/femmes-encadrement/"/>
+ </url>
  <url><loc>https://jeanndenzako.github.io/fr/notes/femmes-encadrement/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/women-in-management/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/femmes-encadrement/"/></url>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/femmes-encadrement/"/>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/premature-deindustrialisation-africa/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/burundi-inflation-pass-through/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/eac-youth-unemployment-output/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/verdict-cjea-amnistie-burundi/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/corruption-control-convergence/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/maitrise-corruption-convergence/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/benin-school-to-work/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/burundi-infrastructure-tax/</loc>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/ecart-production-burundi/</loc>
+ </url>
 </urlset>

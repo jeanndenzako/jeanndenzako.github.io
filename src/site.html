@@ -273,9 +273,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset
   <h2><span class="en">Research and working papers</span><span class="fr">Recherche et documents de travail</span></h2>
   <p class="en">Applied work on Burundi, the EAC and Africa, written to inform policy. Papers marked FR are in French.</p>
   <p class="fr">Travaux appliqués sur le Burundi, la CAE et l'Afrique, pensés pour éclairer les politiques publiques. Les documents marqués FR sont en français.</p>
-  <ul class="papers" id="papers"></ul>
+  <ul class="papers" id="papers">{{PAPERS}}</ul>
   <h3 class="sub"><span class="en">In progress</span><span class="fr">En cours</span></h3>
-  <ul class="papers" id="wip"></ul>
+  <ul class="papers" id="wip">{{WIP}}</ul>
  </div>
 </section>
 
@@ -332,28 +332,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <script>
 {
-const P=[
- {t:"Does Africa Deindustrialise Before It Industrialises? Panel Evidence from the Economic Transformation Database, 1990–2018",en:"Early deindustrialisation is confined to southern Africa; most of the region is still adding factory jobs, but less productive ones.",fr:"La désindustrialisation précoce se limite à l'Afrique australe ; la plupart des pays ajoutent encore des emplois industriels, mais moins productifs.",l:"EN",u:[["/papers/premature-deindustrialisation-africa.pdf"]],n:15},
- {t:"Short Memory, Fast Pass-Through: Inflation and the Exchange Rate in Burundi, 1966–2024",en:"How quickly exchange-rate shocks reach prices, and how long inflation lingers.",fr:"La vitesse à laquelle les chocs de change atteignent les prix et la persistance de l'inflation.",l:"EN",u:[["/papers/burundi-inflation-pass-through.pdf"]],n:16},
- {t:"When Unemployment Is the Wrong Signal: Youth Labor Markets and Output in the East African Community",en:"Why youth unemployment says little about slack in East African economies.",fr:"Pourquoi le chômage des jeunes renseigne mal sur la conjoncture en Afrique de l'Est.",l:"EN",u:[["/papers/eac-youth-unemployment-output.pdf"]],n:20},
- {t:"Après le verdict de la Cour de l'EAC, peut-on encore parler de putschistes ? Pour une économie politique de la réconciliation burundaise",en:"The EACJ third-term ruling and the economics of reconciliation in Burundi.",fr:"L'arrêt de la CJEA sur le troisième mandat et l'économie de la réconciliation au Burundi.",l:"FR",u:[["/papers/verdict-cjea-amnistie-burundi.pdf"]],n:15},
- {t:"Corruption Control and Conditional Convergence: Evidence for Africa and the East African Community, 2016–2025",en:"Barro-type growth regressions linking governance to growth, 2016 to 2025.",fr:"Régressions de croissance à la Barro reliant gouvernance et croissance, 2016 à 2025.",l:"EN · FR",u:[["/papers/corruption-control-convergence-en.pdf","EN"],["/papers/maitrise-corruption-convergence-fr.pdf","FR"]],n:16},
- {t:"Women's Economic Inclusion and GDP per Capita Growth in East Africa",en:"Panel evidence on women's labour-market inclusion and income growth.",fr:"Données de panel sur l'inclusion économique des femmes et la croissance du revenu.",l:"EN"},
- {t:"Two Doors Out of School: Destination-Specific Hazards and the School-to-Work Transition in Benin",en:"How fast young Beninese leaving school move into wage work or into own-account and family work.",fr:"La vitesse à laquelle les jeunes Béninois sortis de l'école accèdent à l'emploi salarié ou au travail indépendant et familial.",l:"EN",u:[["/papers/benin-school-to-work.pdf"]],n:23},
- {t:"The Infrastructure Tax on Burundian Firms: Transport, Power, and the Scale of Self-Generation",en:"Evidence from the 2025 World Bank Enterprise Survey on binding constraints for firms.",fr:"Les contraintes des entreprises selon l'enquête Entreprises 2025 de la Banque mondiale.",l:"EN",u:[["/papers/burundi-infrastructure-tax.pdf"]],n:14},
- {t:"L'écart de production peut-il guider la politique monétaire au Burundi ? Chocs d'offre et inflation, 1960-2024",en:"Output gap, supply shocks and inflation in Burundi.",fr:"Écart de production, chocs d'offre et inflation au Burundi.",l:"FR",u:[["/papers/ecart-production-burundi.pdf"]],n:32},
- {t:"Croissance confisquée",en:"Book in progress on Burundi's development through the lens of inclusive and extractive institutions.",fr:"Livre en préparation sur le développement du Burundi au prisme des institutions inclusives et extractives.",l:"FR"}
-];
-const L=document.documentElement.lang==='fr'?'fr':'en';
-const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const lk=(u,inner)=>`<a href="${u}" target="_blank" rel="noopener">${inner}</a>`;
-const row=p=>{
- const title=p.u?lk(p.u[0][0],esc(p.t)):esc(p.t);
- const meta=p.u?`<span class="meta">${L==='fr'?'Document de travail, '+p.n+' pages':'Working paper, '+p.n+' pages'}</span>`:'';
- const pdf=p.u?`<span class="dl">`+p.u.map(([u,lab])=>lk(u,(L==='fr'?'Lire le PDF':'Read the PDF')+(lab?' ('+lab+')':''))).join(', ')+`</span>`:'';
- return `<li><span class="tag${p.l==='FR'?' fr-t':''}">${p.l}</span><div><h3>${title}</h3><p>${esc(p[L])}</p>${meta}${pdf}</div></li>`;};
-document.getElementById('papers').innerHTML=P.filter(p=>p.u).map(row).join('');
-document.getElementById('wip').innerHTML=P.filter(p=>!p.u).map(row).join('');
 // keep the reader's place when switching language
 for(const a of document.querySelectorAll('.lang a'))a.addEventListener('click',()=>{if(location.hash)a.href=a.getAttribute('href')+location.hash;});
 }

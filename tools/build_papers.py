@@ -1,0 +1,141 @@
+"""Build one landing page per working paper, plus the sitemap, from tools/papers.json.
+
+Each paper with a PDF gets /papers/<slug>/index.html carrying its title, abstract,
+keywords, a suggested citation and the Google Scholar (Highwire) citation tags
+that let Scholar and Google index it under the author's name.
+Run after editing papers.json:  python3 tools/build_papers.py
+"""
+import json
+from pathlib import Path
+from html import escape as e
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://jeanndenzako.github.io"
+AUTHOR = "Jean Ndenzako"
+PAPERS = json.loads((ROOT / "tools" / "papers.json").read_text(encoding="utf-8"))
+BY = {p["slug"]: p for p in PAPERS if p.get("slug")}
+
+T = {
+ "en": dict(abs="Abstract", kw="Keywords", jel="JEL classification", cite="Suggested citation", pdf="Download the PDF",
+            wp="Working paper", pages="pages", back="All research", home="/", other="Version française",
+            series="The Policy Vector Working Paper", month={"12": "December"}),
+ "fr": dict(abs="Résumé", kw="Mots-clés", jel="Classification JEL", cite="Citation suggérée", pdf="Télécharger le PDF",
+            wp="Document de travail", pages="pages", back="Tous les travaux", home="/fr/", other="English version",
+            series="Document de travail The Policy Vector", month={"12": "décembre"}),
+}
+
+def human_date(p, t):
+    y, m, *d = p["date"].split("-")
+    s = f'{t["month"][m]} {y}'
+    return f"{int(d[0])} {s}" if d else s
+
+def page(p):
+    L = p["lang"]; t = T[L]
+    url = f'{SITE}/papers/{p["slug"]}/'
+    pdf = f'{SITE}/papers/{p["pdf"]}'
+    year = p["date"][:4]
+    kws = [k.strip() for k in p["keywords"].replace(";", ",").split(",") if k.strip()]
+    alt = BY.get(p.get("alt", ""))
+    head_alt = ""
+    if alt:
+        head_alt = (f'<link rel="alternate" hreflang="{L}" href="{url}">\n'
+                    f'<link rel="alternate" hreflang="{alt["lang"]}" href="{SITE}/papers/{alt["slug"]}/">\n')
+    cite_tags = "\n".join(filter(None, [
+        f'<meta name="citation_title" content="{e(p["title"])}">',
+        f'<meta name="citation_author" content="Ndenzako, Jean">',
+        f'<meta name="citation_publication_date" content="{p["date"].replace("-", "/")}">',
+        f'<meta name="citation_online_date" content="{p["date"].replace("-", "/")}">',
+        f'<meta name="citation_technical_report_institution" content="The Policy Vector">',
+        f'<meta name="citation_language" content="{L}">',
+        f'<meta name="citation_pdf_url" content="{pdf}">',
+        f'<meta name="citation_abstract_html_url" content="{url}">',
+        f'<meta name="citation_keywords" content="{e("; ".join(kws))}">' if kws else "",
+        f'<meta name="DC.creator" content="Ndenzako, Jean">',
+    ]))
+    ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": p["title"][:110], "name": p["title"],
+          "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "/"}, "datePublished": p["date"],
+          "inLanguage": L, "abstract": p["abstract"], "url": url, "keywords": kws,
+          "encoding": {"@type": "MediaObject", "contentUrl": pdf, "encodingFormat": "application/pdf"},
+          "publisher": {"@type": "Organization", "name": "The Policy Vector", "url": SITE + "/"}}
+    desc = p["abstract"][:157].rsplit(" ", 1)[0] + "…"
+    cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {t["series"]}. {url}'
+    other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
+    jel = f'<p><strong>{t["jel"]}:</strong> {e(p["jel"])}</p>' if p.get("jel") else ""
+    kwp = f'<p><strong>{t["kw"]}:</strong> {e(", ".join(kws))}</p>' if kws else ""
+    return f'''<!DOCTYPE html>
+<html lang="{L}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(p["title"])} | Jean Ndenzako</title>
+<meta name="description" content="{e(desc)}">
+<meta name="author" content="{AUTHOR}">
+<link rel="canonical" href="{url}">
+{head_alt}{cite_tags}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Policy Vector">
+<meta property="og:title" content="{e(p["title"])}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}/assets/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23004C97'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='21' fill='%23fff'%3EPV%3C/text%3E%3C/svg%3E">
+<style>
+:root{{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#14212e,#e6edf5);--mute:light-dark(#51606f,#9fb0c2);--blue:light-dark(#004C97,#6aa8ea);--soft:light-dark(#eef4fa,#112235)}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}}
+header{{background:#004C97;color:#fff;padding:14px max(5vw,16px)}}header a{{color:#fff;text-decoration:none;font-weight:700}}
+main{{max-width:820px;margin:0 auto;padding:40px max(5vw,16px) 64px}}
+.k{{color:#E87722;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}}
+h1{{font-size:clamp(26px,3.6vw,38px);line-height:1.15;color:var(--blue);margin:.3em 0 .4em}}
+.by{{color:var(--mute);margin:0 0 24px}}.by a{{color:inherit}}
+h2{{font-size:20px;margin:28px 0 8px}}
+.btn{{display:inline-block;background:#004C97;color:#fff;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none}}
+.cite{{background:var(--soft);padding:14px 18px;border-radius:8px;font-size:15px}}
+a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:2px}}
+</style>
+</head>
+<body>
+<header><a href="{t["home"]}">Jean Ndenzako · The Policy Vector</a></header>
+<main>
+<div class="k">{t["wp"]} · {human_date(p, t)}</div>
+<h1>{e(p["title"])}</h1>
+<p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}</p>
+<p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a></p>
+{other}
+<h2>{t["abs"]}</h2>
+<p>{e(p["abstract"])}</p>
+{kwp}
+{jel}
+<h2>{t["cite"]}</h2>
+<p class="cite">{cite}</p>
+<p><a href="{t["home"]}#research">← {t["back"]}</a></p>
+</main>
+</body>
+</html>
+'''
+
+urls = []
+for p in PAPERS:
+    if not p.get("pdf"):
+        continue
+    out = ROOT / "papers" / p["slug"] / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page(p), encoding="utf-8")
+    urls.append((f'{SITE}/papers/{p["slug"]}/', None))
+    print("wrote", out.relative_to(ROOT))
+
+# sitemap: home pages, briefs (EN/FR pairs) and paper pages
+pair = lambda a, b: [(a, (a, b)), (b, (a, b))]
+entries = pair(SITE + "/", SITE + "/fr/") + pair(SITE + "/briefs/women-in-management/", SITE + "/fr/notes/femmes-encadrement/") + urls
+xml = ['<?xml version="1.0" encoding="UTF-8"?>',
+       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+for loc, alts in entries:
+    xml.append(f" <url><loc>{loc}</loc>")
+    if alts:
+        xml.append(f'  <xhtml:link rel="alternate" hreflang="en" href="{alts[0]}"/>')
+        xml.append(f'  <xhtml:link rel="alternate" hreflang="fr" href="{alts[1]}"/>')
+    xml.append(" </url>")
+xml.append("</urlset>")
+(ROOT / "sitemap.xml").write_text("\n".join(xml) + "\n", encoding="utf-8")
+print("wrote sitemap.xml with", len(entries), "URLs")

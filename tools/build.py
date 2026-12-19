@@ -5,9 +5,36 @@ the French page. Run after every edit:  python3 tools/build.py
 """
 from pathlib import Path
 from bs4 import BeautifulSoup
+import json
+from html import escape as e
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = (ROOT / "src" / "site.html").read_text(encoding="utf-8")
+PAPERS = json.loads((ROOT / "tools" / "papers.json").read_text(encoding="utf-8"))
+
+
+def paper_rows(lang, done):
+    """Paper list written straight into the HTML so search engines see it without JavaScript."""
+    rows = []
+    for p in PAPERS:
+        if p.get("listed") is False or bool(p.get("pdf")) != done:
+            continue
+        title = e(p["title"])
+        if done:
+            title = f'<a href="/papers/{p["slug"]}/" hreflang="{p["lang"]}">{title}</a>'
+            meta = f'<span class="meta">{"Document de travail, " if lang == "fr" else "Working paper, "}{p["n"]} pages</span>'
+            files = [(p["pdf"], "EN" if p.get("alt") else "")]
+            if p.get("alt"):
+                files.append((next(q for q in PAPERS if q.get("slug") == p["alt"])["pdf"], "FR"))
+            lab = "Lire le PDF" if lang == "fr" else "Read the PDF"
+            pdf = '<span class="dl">' + ", ".join(
+                f'<a href="/papers/{f}" target="_blank" rel="noopener">{lab}{" (" + l + ")" if l else ""}</a>' for f, l in files) + "</span>"
+        else:
+            meta = pdf = ""
+        cls = ' fr-t' if p["tag"] == "FR" else ""
+        rows.append(f'<li><span class="tag{cls}">{p["tag"]}</span><div><h3>{title}</h3><p>{e(p[lang])}</p>{meta}{pdf}</div></li>')
+    return "".join(rows)
+
 
 PAGES = {
     "en": dict(out=ROOT / "index.html", URL="https://jeanndenzako.github.io/", HOME="/",
@@ -24,7 +51,7 @@ PAGES = {
 
 for lang, p in PAGES.items():
     other = "fr" if lang == "en" else "en"
-    html = SRC.replace("{{LANG}}", lang)
+    html = SRC.replace("{{LANG}}", lang).replace("{{PAPERS}}", paper_rows(lang, True)).replace("{{WIP}}", paper_rows(lang, False))
     for k in ("URL", "HOME", "LOCALE", "TITLE", "DESC"):
         html = html.replace("{{" + k + "}}", p[k].replace('"', "&quot;"))
     html = html.replace("{{EN_CUR}}", 'aria-current="page"' if lang == "en" else "")
