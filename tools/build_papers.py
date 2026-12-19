@@ -48,6 +48,7 @@ def page(p):
         f'<meta name="citation_technical_report_institution" content="The Policy Vector">',
         f'<meta name="citation_language" content="{L}">',
         f'<meta name="citation_pdf_url" content="{pdf}">',
+        f'<meta name="citation_doi" content="{p["doi"]}">' if p.get("doi") else "",
         f'<meta name="citation_abstract_html_url" content="{url}">',
         f'<meta name="citation_keywords" content="{e("; ".join(kws))}">' if kws else "",
         f'<meta name="DC.creator" content="Ndenzako, Jean">',
@@ -55,11 +56,14 @@ def page(p):
     ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": p["title"][:110], "name": p["title"],
           "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "/"}, "datePublished": p["date"],
           "inLanguage": L, "abstract": p["abstract"], "url": url, "keywords": kws,
+          **({"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": p["doi"]}, "sameAs": "https://doi.org/" + p["doi"]} if p.get("doi") else {}),
           "encoding": {"@type": "MediaObject", "contentUrl": pdf, "encodingFormat": "application/pdf"},
           "publisher": {"@type": "Organization", "name": "The Policy Vector", "url": SITE + "/"}}
     desc = p["abstract"][:157].rsplit(" ", 1)[0] + "…"
-    cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {t["series"]}. {url}'
+    link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else url
+    cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {t["series"]}. {link}'
     other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
+    doi_line = f'<p class="doi">DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a> (Zenodo)</p>' if p.get("doi") else ""
     jel = f'<p><strong>{t["jel"]}:</strong> {e(p["jel"])}</p>' if p.get("jel") else ""
     kwp = f'<p><strong>{t["kw"]}:</strong> {e(", ".join(kws))}</p>' if kws else ""
     return f'''<!DOCTYPE html>
@@ -102,6 +106,7 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 <h1>{e(p["title"])}</h1>
 <p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}</p>
 <p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a></p>
+{doi_line}
 {other}
 <h2>{t["abs"]}</h2>
 <p>{e(p["abstract"])}</p>
