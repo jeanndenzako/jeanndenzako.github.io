@@ -1,5 +1,19 @@
 [
  {
+  "slug": "burundi-depreciation-cause-pass-through",
+  "pdf": "burundi-depreciation-cause-pass-through.pdf",
+  "lang": "en",
+  "date": "2026-12-22",
+  "n": 25,
+  "tag": "EN",
+  "title": "Does the Cause of a Depreciation Matter for Prices? Exchange-Rate Pass-Through in Burundi, 1968–2022",
+  "en": "Money creation raises prices without moving the official rate; whether shortage-driven depreciations do is harder to establish.",
+  "fr": "La création monétaire fait monter les prix sans modifier le taux officiel ; l'effet des dépréciations dues aux pénuries de devises est plus difficile à établir.",
+  "abstract": "A depreciation is often expected to raise prices mainly when money creation lies behind it. I examine this for Burundi, where the central bank has administered the exchange rate for six decades and foreign-exchange shortages recur. A Bayesian structural vector autoregression on annual data for 1968–2022 separates depreciations driven by money creation from those driven by shortages, using sign restrictions and then narrative restrictions drawn from International Monetary Fund documents on 1997–1999. The standard approach ranks money creation first with probability 0.89, but the restrictions alone give 0.83, and the ranking fades once the money shock is no longer required to raise prices. Treating 1997 and 1998 as shortage years lifts median pass-through from shortages from zero to between 0.21 and 0.33, a result that rests on 1997. Official-rate pass-through is 0.25 if the rate can affect prices within the year and 0.04 if it cannot. One result holds under all five orderings tested: money creation raises prices, by about 2.2 per cent for a 10 per cent rise in base money in the main ordering, while the official rate does not weaken. Annual data thus support restraint in money creation, but not the claim that a devaluation without it would leave prices alone. Studies of shock-dependent pass-through should report what their restrictions imply before any data are used.",
+  "keywords": "exchange-rate pass-through; foreign-exchange shortage; monetary financing; sign restrictions; narrative identification; Burundi",
+  "jel": "C32, E31, E51, F31, O55"
+ },
+ {
   "slug": "premature-deindustrialisation-africa",
   "pdf": "premature-deindustrialisation-africa.pdf",
   "lang": "en",
