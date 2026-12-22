@@ -16,10 +16,10 @@ PAPERS = json.loads((ROOT / "tools" / "papers.json").read_text(encoding="utf-8")
 BY = {p["slug"]: p for p in PAPERS if p.get("slug")}
 
 T = {
- "en": dict(abs="Abstract", kw="Keywords", jel="JEL classification", cite="Suggested citation", pdf="Download the PDF",
+ "en": dict(abs="Abstract", kw="Keywords", jel="JEL classification", cite="Suggested citation", pdf="Download the PDF", rep="Replication package", repd="Code, simulation results and figures", lic="Reuse", lict='The paper and the results are licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may share and adapt them, including commercially, if you credit the author, link to the licence and indicate any changes.', licc=' The code is under the <a href="https://opensource.org/license/mit">MIT</a> licence: you may use and modify it freely if you keep the copyright notice.',
             wp="Working paper", pages="pages", back="All research", home="/", other="Version française",
             series="The Policy Vector Working Paper", month={"12": "December"}),
- "fr": dict(abs="Résumé", kw="Mots-clés", jel="Classification JEL", cite="Citation suggérée", pdf="Télécharger le PDF",
+ "fr": dict(abs="Résumé", kw="Mots-clés", jel="Classification JEL", cite="Citation suggérée", pdf="Télécharger le PDF", rep="Dossier de réplication", repd="Code, résultats des simulations et figures", lic="Réutilisation", lict="Le document et les résultats sont sous licence <a rel='license' href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a> : vous pouvez les partager et les adapter, y compris à des fins commerciales, en citant l'auteur, en renvoyant à la licence et en signalant les modifications.", licc=" Le code est sous licence <a href='https://opensource.org/license/mit'>MIT</a> : vous pouvez l'utiliser et le modifier librement en conservant la mention de copyright.",
             wp="Document de travail", pages="pages", back="Tous les travaux", home="/fr/", other="English version",
             series="Document de travail The Policy Vector", month={"12": "décembre"}),
 }
@@ -55,7 +55,7 @@ def page(p):
     ]))
     ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": p["title"][:110], "name": p["title"],
           "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "/"}, "datePublished": p["date"],
-          "inLanguage": L, "abstract": p["abstract"], "url": url, "keywords": kws,
+          "inLanguage": L, **({"license": "https://creativecommons.org/licenses/by/4.0/"} if p.get("licence") == "CC BY 4.0" else {}), "abstract": p["abstract"], "url": url, "keywords": kws,
           **({"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": p["doi"]}, "sameAs": "https://doi.org/" + p["doi"]} if p.get("doi") else {}),
           "encoding": {"@type": "MediaObject", "contentUrl": pdf, "encodingFormat": "application/pdf"},
           "publisher": {"@type": "Organization", "name": "The Policy Vector", "url": SITE + "/"}}
@@ -72,6 +72,13 @@ def page(p):
     if green:
         css_extra = "\nh1,.k{color:light-dark(#137B72,#5cc4b8)}.btn{background:#137B72}.sub{font-size:19px;color:var(--mute);margin:0 0 14px}"
     sub = f'\n<p class="sub">{e(p["subtitle"])}</p>' if p.get("subtitle") else ""
+    rep = ""
+    if p.get("replication"):
+        kb = round((ROOT / "papers" / p["replication"]).stat().st_size / 1024)
+        unit = "ko" if L == "fr" else "KB"
+        rep = f'\n<h2>{t["rep"]}</h2>\n<p><a href="/papers/{p["replication"]}" download>{t["repd"]}</a> (ZIP, {kb} {unit})</p>'
+    if p.get("licence") == "CC BY 4.0":
+        rep += f'\n<h2>{t["lic"]}</h2>\n<p>{t["lict"]}{t["licc"] if p.get("replication") else ""}</p>'
     link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else url
     cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {t["series"]}. {link}'
     other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
@@ -123,7 +130,7 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 <h2>{t["abs"]}</h2>
 <p>{e(p["abstract"])}</p>
 {kwp}
-{jel}
+{jel}{rep}
 <h2>{t["cite"]}</h2>
 <p class="cite">{cite}</p>
 <p><a href="{t["home"]}#research">← {t["back"]}</a></p>
