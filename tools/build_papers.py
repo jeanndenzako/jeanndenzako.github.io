@@ -60,6 +60,18 @@ def page(p):
           "encoding": {"@type": "MediaObject", "contentUrl": pdf, "encodingFormat": "application/pdf"},
           "publisher": {"@type": "Organization", "name": "The Policy Vector", "url": SITE + "/"}}
     desc = p["abstract"][:157].rsplit(" ", 1)[0] + "…"
+    # "style": "green" papers have their own link-preview cover (tools/make_cover.py) and green titles
+    green = p.get("style") == "green"
+    og = f"{SITE}/assets/og-card.png"
+    og_extra = css_extra = ""
+    if green and (ROOT / "papers" / p["slug"] / "og.png").exists():
+        og = f"{url}og.png"
+        og_extra = (f'\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
+                    f'\n<meta property="og:image:alt" content="{e(p["title"])}: {t["wp"].lower()}, Jean Ndenzako">'
+                    f'\n<meta name="twitter:image" content="{og}">')
+    if green:
+        css_extra = "\nh1,.k{color:light-dark(#137B72,#5cc4b8)}.btn{background:#137B72}.sub{font-size:19px;color:var(--mute);margin:0 0 14px}"
+    sub = f'\n<p class="sub">{e(p["subtitle"])}</p>' if p.get("subtitle") else ""
     link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else url
     cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {t["series"]}. {link}'
     other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
@@ -81,7 +93,7 @@ def page(p):
 <meta property="og:title" content="{e(p["title"])}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/assets/og-card.png">
+<meta property="og:image" content="{og}">{og_extra}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23004C97'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='21' fill='%23fff'%3EPV%3C/text%3E%3C/svg%3E">
@@ -96,14 +108,14 @@ h1{{font-size:clamp(26px,3.6vw,38px);line-height:1.15;color:var(--blue);margin:.
 h2{{font-size:20px;margin:28px 0 8px}}
 .btn{{display:inline-block;background:#004C97;color:#fff;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none}}
 .cite{{background:var(--soft);padding:14px 18px;border-radius:8px;font-size:15px}}
-a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:2px}}
+a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:2px}}{css_extra}
 </style>
 </head>
 <body>
 <header><a href="{t["home"]}">Jean Ndenzako · The Policy Vector</a></header>
 <main>
 <div class="k">{t["wp"]} · {human_date(p, t)}</div>
-<h1>{e(p["title"])}</h1>
+<h1>{e(p["title"])}</h1>{sub}
 <p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}</p>
 <p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a></p>
 {doi_line}

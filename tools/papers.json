@@ -1,5 +1,22 @@
 [
  {
+  "slug": "burundi-exchange-rate-unification",
+  "pdf": "burundi-exchange-rate-unification.pdf",
+  "lang": "en",
+  "date": "2026-12",
+  "n": 15,
+  "tag": "EN",
+  "style": "green",
+  "title": "Exchange Rate Unification and Macroeconomic Stabilization in Burundi",
+  "subtitle": "A small open economy DSGE framework with foreign exchange rationing and a parallel market",
+  "en": "Three illustrative paths to a single exchange rate, and why a new official price does not by itself end the shortage of foreign currency.",
+  "fr": "Trois trajectoires illustratives vers un taux de change unique, et pourquoi un nouveau cours officiel ne met pas fin à lui seul à la pénurie de devises.",
+  "abstract": "Burundi’s dual foreign exchange market raises a question that conventional exchange-rate models are not well equipped to answer: can a change in the official price of foreign currency eliminate a shortage when a substantial share of imports is already financed outside the banking system? This paper develops a small open economy framework combining New Keynesian nominal rigidities with foreign exchange rationing, a parallel-market premium, and the interaction between monetary financing, export receipts and foreign currency availability. A reported share of 63 percent of import financing exposed to the parallel rate is used as a calibration assumption, not as an independently established statistic. The paper compares three illustrative transition strategies over twenty quarters using a transparent deterministic approximation of the proposed DSGE framework. Under the baseline parameterization, rapid official realignment produces a post-reform annualized inflation peak of 22.8 percent and brings the premium below 5 percent in three quarters. Gradual convergence yields a lower inflation peak (15.0 percent), but takes eleven quarters to reach the same threshold. Prior stabilization generates a peak of 10.1 percent and closes the premium more quickly than gradual convergence. Rankings depend fundamentally on the costs assigned to inflation, economic activity and market segmentation. The exercise is neither a structural estimation nor a solved rational-expectations DSGE. Its contribution is to distinguish a change in the quoted exchange rate from elimination of the rationing that supports a dual market.",
+  "cover_abstract": "Can a new official exchange rate end a shortage of foreign currency when many imports are already financed outside the banks? The paper compares three illustrative reform paths over twenty quarters. Rapid realignment brings the parallel premium below 5 percent in three quarters, but annualized inflation peaks at 22.8 percent. Gradual convergence peaks at 15.0 percent and takes eleven quarters. Stabilizing first peaks at 10.1 percent and takes six. The ranking depends on the costs assigned to inflation, activity and market segmentation. These are conditional simulations, not forecasts.",
+  "keywords": "Burundi; parallel exchange market; exchange rate unification; DSGE; inflation; international reserves; fiscal dominance",
+  "jel": "E31, E52, F31, F41"
+ },
+ {
   "slug": "burundi-depreciation-cause-pass-through",
   "pdf": "burundi-depreciation-cause-pass-through.pdf",
   "lang": "en",
