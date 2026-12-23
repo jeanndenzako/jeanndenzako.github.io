@@ -67,7 +67,7 @@ def page(p):
     if green and (ROOT / "papers" / p["slug"] / "og.png").exists():
         og = f"{url}og.png"
         og_extra = (f'\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
-                    f'\n<meta property="og:image:alt" content="{e(p["title"])}: {t["wp"].lower()}, Jean Ndenzako">'
+                    f'\n<meta property="og:image:alt" content="{e(p["title"])}: {e(p.get("kind", t["wp"]).lower())}, Jean Ndenzako">'
                     f'\n<meta name="twitter:image" content="{og}">')
     if green:
         css_extra = "\nh1,.k{color:light-dark(#137B72,#5cc4b8)}.btn{background:#137B72}.sub{font-size:19px;color:var(--mute);margin:0 0 14px}"
@@ -80,7 +80,7 @@ def page(p):
     if p.get("licence") == "CC BY 4.0":
         rep += f'\n<h2>{t["lic"]}</h2>\n<p>{t["lict"]}{t["licc"] if p.get("replication") else ""}</p>'
     link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else url
-    cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {t["series"]}. {link}'
+    cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {p.get("series", t["series"])}. {link}'
     other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
     doi_line = f'<p class="doi">DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a> (Zenodo)</p>' if p.get("doi") else ""
     jel = f'<p><strong>{t["jel"]}:</strong> {e(p["jel"])}</p>' if p.get("jel") else ""
@@ -121,7 +121,7 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 <body>
 <header><a href="{t["home"]}">Jean Ndenzako · The Policy Vector</a></header>
 <main>
-<div class="k">{t["wp"]} · {human_date(p, t)}</div>
+<div class="k">{e(p.get("kind", t["wp"]))} · {human_date(p, t)}</div>
 <h1>{e(p["title"])}</h1>{sub}
 <p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}</p>
 <p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a></p>

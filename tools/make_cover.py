@@ -43,7 +43,7 @@ def html(p, w, h, portrait):
     t = L[p["lang"]]
     y, m = p["date"].split("-")[:2]
     date = f'{MONTHS[p["lang"]][int(m) - 1]} {y}'
-    k = f'<div class="k">{t[0]}<i>|</i>{t[1]}</div>'
+    k = f'<div class="k">{e(p.get("kicker", t[0]))}<i>|</i>{e(p.get("kind", t[1]))}</div>'
     head = f'<h1>{e(p["title"])}</h1><div class="s">{e(p.get("subtitle", ""))}</div><div class="a">Jean Ndenzako</div><div class="d">{date}</div>'
     text = p["abstract"] if portrait else p.get("cover_abstract", p["abstract"])
     body = f'<h2>{t[2]}</h2><p class="t">{e(text)}</p>'
