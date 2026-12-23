@@ -8,6 +8,7 @@ Personal website of Jean Ndenzako (The Policy Vector), served by GitHub Pages.
 - `assets/og-card.png` is the preview image shown when the site is shared on LinkedIn or X.
 - Policy briefs: PDFs and charts live in `briefs/` (English) and `fr/notes/` (French). Each brief is one entry in `BRIEFS` in `tools/build_briefs.py`; run `python3 tools/build_briefs.py` to write its two web pages, and add a card to the `#briefs` section of `src/site.html`.
 - Green working-paper style: give the entry in `tools/papers.json` `"style": "green"`, a `subtitle` and a short `cover_abstract` (about 85 words), then run `python3 tools/make_cover.py <slug>` before `build_papers.py`. It makes the link-preview image and the X and LinkedIn covers in `papers/<slug>/`.
+- `"cover": "site"` in a green entry gives its covers the look of the paper page (blue band, sans type), saved as `og-site.png`, `cover-x-site.png` and `cover-linkedin-site.png`.
 - Optional fields of an entry: `kicker` (left part of the green cover's top line), `kind` (e.g. "Commentaire" instead of "Document de travail"), `series` (name used in the suggested citation), `replication_note` (label of the ZIP link).
 - Replication files: put the ZIP in `papers/` and add `"replication": "<file>.zip"` to the entry in `tools/papers.json`; the paper page then shows a download link.
 - Licence: `"licence": "CC BY 4.0"` in an entry adds a Reuse section to that paper page (and the MIT notice for code when there is a replication ZIP).

@@ -39,7 +39,20 @@ p.t{{font-size:var(--b);line-height:1.36;text-wrap:pretty}}
 .port h1{{margin-top:36px}} .port .s{{margin:20px 0 22px}} .port h2{{margin-top:26px}}
 """
 
+# "cover": "site" -> same look as the paper page: blue band on top, sans type, green title
+SITE_CSS = """
+body{font-family:'Public Sans','Inter',system-ui,sans-serif;padding-top:0!important}
+.band{background:#004C97;color:#fff;font-weight:700;font-size:26px;line-height:1;margin:0 -56px 34px;padding:26px 56px}
+.port .band{margin:0 -70px 44px;padding:32px 70px;font-size:30px}
+.k{border:0;padding:0;font-family:inherit;letter-spacing:.04em}
+h1,.s,h2{font-family:inherit} h1{line-height:1.15} h2{color:#14212e}
+.land{--t:46px;--s:22px;--b:20.5px;--k:18px} .land .c{margin-top:16px;grid-template-columns:1.02fr 1fr;gap:48px}
+.land .s{margin:14px 0 20px} .port{--t:56px;--s:27px;--b:23.5px} .port h1{margin-top:18px}
+.f{font-family:inherit;border-top-color:#c9d6e4}
+"""
+
 def html(p, w, h, portrait):
+    site = p.get("cover") == "site"
     t = L[p["lang"]]
     y, m = p["date"].split("-")[:2]
     date = f'{MONTHS[p["lang"]][int(m) - 1]} {y}'
@@ -53,9 +66,10 @@ def html(p, w, h, portrait):
         inner = head + body
     else:
         inner = f'<div class="c"><div>{head}</div><div>{body}</div></div>'
+    band = '<div class="band">Jean Ndenzako · The Policy Vector</div>' if site else ''
     foot = f'<div class="f"><span>The Policy Vector</span><span>jeanndenzako.github.io</span></div>'
-    return (f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS} body{{width:{w}px;height:{h}px}}</style>'
-            f'<body class="{"port" if portrait else "land"}">{k}{inner}{foot}')
+    return (f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS}{SITE_CSS if site else ""} body{{width:{w}px;height:{h}px}}</style>'
+            f'<body class="{"port" if portrait else "land"}">{band}{k}{inner}{foot}')
 
 slugs = sys.argv[1:]
 with sync_playwright() as pw:
@@ -75,6 +89,7 @@ with sync_playwright() as pw:
                 B.style.setProperty(v,parseFloat(getComputedStyle(B).getPropertyValue(v))*.98+'px')}}
               return [fits(),getComputedStyle(B).getPropertyValue('--b')]}""", h)
             assert ok[0], f"{name}: text does not fit; shorten cover_abstract"
-            pg.screenshot(path=str(out / f"{name}.png")); pg.close()
-            print("wrote", (out / f"{name}.png").relative_to(ROOT), "body text", ok[1])
+            f = name + ("-site" if p.get("cover") == "site" else "") + ".png"
+            pg.screenshot(path=str(out / f)); pg.close()
+            print("wrote", (out / f).relative_to(ROOT), "body text", ok[1])
     b.close()
