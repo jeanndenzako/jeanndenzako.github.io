@@ -76,7 +76,7 @@ def page(p):
     if p.get("replication"):
         kb = round((ROOT / "papers" / p["replication"]).stat().st_size / 1024)
         unit = "ko" if L == "fr" else "KB"
-        rep = f'\n<h2>{t["rep"]}</h2>\n<p><a href="/papers/{p["replication"]}" download>{t["repd"]}</a> (ZIP, {kb} {unit})</p>'
+        rep = f'\n<h2>{t["rep"]}</h2>\n<p><a href="/papers/{p["replication"]}" download>{p.get("replication_note", t["repd"])}</a> (ZIP, {kb} {unit})</p>'
     if p.get("licence") == "CC BY 4.0":
         rep += f'\n<h2>{t["lic"]}</h2>\n<p>{t["lict"]}{t["licc"] if p.get("replication") else ""}</p>'
     link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else url

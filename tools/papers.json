@@ -1,5 +1,24 @@
 [
  {
+  "slug": "dialogue-public-prive-burundi",
+  "pdf": "dialogue-public-prive-burundi.pdf",
+  "lang": "fr",
+  "date": "2026-12-23",
+  "n": 7,
+  "tag": "FR",
+  "style": "green",
+  "title": "Avant un nouveau secrétariat, faire le bilan du premier",
+  "subtitle": "Dialogue public-privé et investissement au Burundi : commentaire sur la note du Pr Siméon Barumwete",
+  "en": "A public-private dialogue framework has existed in Burundi since 2008: review it, and tackle access to foreign exchange, before creating a new secretariat (in French).",
+  "fr": "Un cadre de dialogue public-privé existe au Burundi depuis 2008 : en faire le bilan et traiter l’accès aux devises avant de créer un nouveau secrétariat.",
+  "abstract": "Le Pr Siméon Barumwete défend l’institutionnalisation du dialogue public-privé au Burundi pour rendre les règles prévisibles et attirer l’investissement. Je partage ce diagnostic et j’y apporte quatre compléments. Premièrement, un cadre de dialogue existe depuis 2008, avec un secrétariat permanent que le gouvernement juge n’avoir « jamais vraiment été opérationnel » et dont la relance est engagée depuis 2024. Le chapitre 2 de la note, qui devait dresser cet état des lieux, manque dans la version publiée. Deuxièmement, le double taux de change décourage l’investisseur avant toute question de concertation : la prime parallèle atteignait 100 % fin avril 2026. Troisièmement, plusieurs chiffres doivent être actualisés, dont celui du crédit au secteur privé, passé de 19 % à 35 % du PIB entre 2020 et 2025. Quatrièmement, l’effet du dialogue sur la croissance est moins établi que la note ne le dit. Je propose d’évaluer d’abord le cadre existant et de lui confier un premier mandat étroit, l’accès aux devises.",
+  "cover_abstract": "Le Pr Siméon Barumwete veut institutionnaliser le dialogue public-privé au Burundi pour attirer l’investissement. Je partage son diagnostic, avec quatre compléments. Un cadre existe depuis 2008, mais il n’a « jamais vraiment été opérationnel », selon le gouvernement. Le double taux de change passe avant la concertation. Le crédit au secteur privé est passé de 19 % à 35 % du PIB en cinq ans, mais moins d’entreprises en profitent. L’effet du dialogue sur la croissance reste à préciser. Je propose de faire d’abord le bilan du cadre existant.",
+  "keywords": "Burundi; dialogue public-privé; investissement; taux de change; crédit; institutions",
+  "jel": "E22, F21, F31, L53, O55",
+  "replication": "dialogue-public-prive-burundi-replication.zip",
+  "replication_note": "Texte source, données, script R et figures"
+ },
+ {
   "slug": "burundi-exchange-rate-unification",
   "pdf": "burundi-exchange-rate-unification.pdf",
   "lang": "en",
