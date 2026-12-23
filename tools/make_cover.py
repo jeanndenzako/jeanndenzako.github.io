@@ -39,20 +39,38 @@ p.t{{font-size:var(--b);line-height:1.36;text-wrap:pretty}}
 .port h1{{margin-top:36px}} .port .s{{margin:20px 0 22px}} .port h2{{margin-top:26px}}
 """
 
-# "cover": "site" -> same look as the paper page: blue band on top, sans type, green title
-SITE_CSS = """
-body{font-family:'Public Sans','Inter',system-ui,sans-serif;padding-top:0!important}
-.band{background:#004C97;color:#fff;font-weight:700;font-size:26px;line-height:1;margin:0 -56px 34px;padding:26px 56px}
-.port .band{margin:0 -70px 44px;padding:32px 70px;font-size:30px}
-.k{border:0;padding:0;font-family:inherit;letter-spacing:.04em}
-h1,.s,h2{font-family:inherit} h1{line-height:1.15} h2{color:#14212e}
-.land{--t:46px;--s:22px;--b:20.5px;--k:18px} .land .c{margin-top:16px;grid-template-columns:1.02fr 1fr;gap:48px}
-.land .s{margin:14px 0 20px} .port{--t:56px;--s:27px;--b:23.5px} .port h1{margin-top:18px}
-.f{font-family:inherit;border-top-color:#c9d6e4}
+# "cover": "page" -> reproduces the paper page: blue band, title, PDF button and the full abstract
+PAGE_CSS = """
+body{font-family:'Public Sans','Inter',system-ui,sans-serif;background:#fff;color:#14212e;padding:0 56px 22px;--t:40px;--b:19px}
+.band{background:#004C97;color:#fff;font-weight:700;font-size:22px;line-height:1;margin:0 -56px;padding:19px 56px}
+.k{border:0;padding:0;font-weight:700;font-size:16px;line-height:1;font-family:inherit;letter-spacing:.04em;margin-top:22px}
+h1{font-family:inherit;font-size:var(--t);line-height:1.14;margin-top:10px;text-wrap:balance}
+.s{font-family:inherit;font-size:19px;margin-top:7px} .row{display:flex;align-items:center;gap:24px;margin-top:13px;font-size:17px;color:#51606f}
+.btn{background:#137B72;color:#fff;font-weight:700;font-size:18px;line-height:1;padding:13px 22px;border-radius:8px}
+h2{font-family:inherit;color:#14212e;font-size:21px;margin:17px 0 5px} p.t{font-size:var(--b);line-height:1.42}
+.f{font-family:inherit;border:0;padding:0;font-size:14px}
+.port{padding:0 64px 34px;--t:54px;--b:26px} .port .band{margin:0 -64px;padding:30px 64px;font-size:30px}
+.port .k{font-size:21px;margin-top:38px} .port h1{margin-top:16px} .port .s{font-size:27px;margin-top:14px} .port .row{margin-top:24px;font-size:23px}
+.port .btn{font-size:25px;padding:19px 30px} .port h2{font-size:29px;margin:30px 0 10px} .port .f{font-size:18px}
 """
+BTN = {"en": ("Download the PDF", "pages"), "fr": ("Télécharger le PDF", "pages")}
+
+def page_html(p, w, h, portrait):
+    t = L[p["lang"]]
+    y, m, *d = p["date"].split("-")
+    date = f'{int(d[0])} ' if d else ""
+    date += f'{MONTHS[p["lang"]][int(m) - 1]} {y}'
+    sub = f'<div class="s">{e(p["subtitle"])}</div>' if p.get("subtitle") else ""
+    return (f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS}{PAGE_CSS} body{{width:{w}px;height:{h}px}}</style>'
+            f'<body class="{"port" if portrait else ""}"><div class="band">Jean Ndenzako · The Policy Vector</div>'
+            f'<div class="k">{e(p.get("kind", t[1]))} · {date}</div><h1>{e(p["title"])}</h1>{sub}'
+            f'<div class="row"><span class="btn">{BTN[p["lang"]][0]}</span><span>Jean Ndenzako · {p["n"]} {BTN[p["lang"]][1]}</span></div>'
+            f'<div><h2>{t[2]}</h2><p class="t">{e(p["abstract"])}</p></div>'
+            f'<div class="f"><span></span><span>jeanndenzako.github.io</span></div>')
 
 def html(p, w, h, portrait):
-    site = p.get("cover") == "site"
+    if p.get("cover") == "page":
+        return page_html(p, w, h, portrait)
     t = L[p["lang"]]
     y, m = p["date"].split("-")[:2]
     date = f'{MONTHS[p["lang"]][int(m) - 1]} {y}'
@@ -66,10 +84,9 @@ def html(p, w, h, portrait):
         inner = head + body
     else:
         inner = f'<div class="c"><div>{head}</div><div>{body}</div></div>'
-    band = '<div class="band">Jean Ndenzako · The Policy Vector</div>' if site else ''
     foot = f'<div class="f"><span>The Policy Vector</span><span>jeanndenzako.github.io</span></div>'
-    return (f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS}{SITE_CSS if site else ""} body{{width:{w}px;height:{h}px}}</style>'
-            f'<body class="{"port" if portrait else "land"}">{band}{k}{inner}{foot}')
+    return (f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS} body{{width:{w}px;height:{h}px}}</style>'
+            f'<body class="{"port" if portrait else "land"}">{k}{inner}{foot}')
 
 slugs = sys.argv[1:]
 with sync_playwright() as pw:
@@ -89,7 +106,7 @@ with sync_playwright() as pw:
                 B.style.setProperty(v,parseFloat(getComputedStyle(B).getPropertyValue(v))*.98+'px')}}
               return [fits(),getComputedStyle(B).getPropertyValue('--b')]}""", h)
             assert ok[0], f"{name}: text does not fit; shorten cover_abstract"
-            f = name + ("-site" if p.get("cover") == "site" else "") + ".png"
+            f = name + ("-page" if p.get("cover") == "page" else "") + ".png"
             pg.screenshot(path=str(out / f)); pg.close()
             print("wrote", (out / f).relative_to(ROOT), "body text", ok[1])
     b.close()

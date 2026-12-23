@@ -64,7 +64,7 @@ def page(p):
     green = p.get("style") == "green"
     og = f"{SITE}/assets/og-card.png"
     og_extra = css_extra = ""
-    og_file = "og-site.png" if p.get("cover") == "site" else "og.png"
+    og_file = "og-page.png" if p.get("cover") == "page" else "og.png"
     if green and (ROOT / "papers" / p["slug"] / og_file).exists():
         og = f"{url}{og_file}"
         og_extra = (f'\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
