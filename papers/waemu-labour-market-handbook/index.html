@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applied Labour Market Analysis with R and ILOSTAT | Jean Ndenzako</title>
+<meta name="description" content="This handbook takes the reader from an empty R session to a finished study of the eight WAEMU labour markets, using ILOSTAT and World Bank data. The labour…">
+<meta name="author" content="Jean Ndenzako">
+<link rel="canonical" href="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/">
+<meta name="citation_title" content="Applied Labour Market Analysis with R and ILOSTAT">
+<meta name="citation_author" content="Ndenzako, Jean">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_online_date" content="2026/12/24">
+<meta name="citation_technical_report_institution" content="The Policy Vector">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook.pdf">
+<meta name="citation_abstract_html_url" content="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/">
+<meta name="citation_keywords" content="labour markets; WAEMU; West Africa; ILOSTAT; R; informal employment; structural transformation; panel data; wild cluster bootstrap; replication">
+<meta name="DC.creator" content="Ndenzako, Jean">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Policy Vector">
+<meta property="og:title" content="Applied Labour Market Analysis with R and ILOSTAT">
+<meta property="og:description" content="This handbook takes the reader from an empty R session to a finished study of the eight WAEMU labour markets, using ILOSTAT and World Bank data. The labour…">
+<meta property="og:url" content="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/">
+<meta property="og:image" content="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/og-page.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Applied Labour Market Analysis with R and ILOSTAT: handbook, Jean Ndenzako">
+<meta name="twitter:image" content="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/og-page.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Applied Labour Market Analysis with R and ILOSTAT", "name": "Applied Labour Market Analysis with R and ILOSTAT", "author": {"@type": "Person", "name": "Jean Ndenzako", "url": "https://jeanndenzako.github.io/"}, "datePublished": "2026-12-24", "inLanguage": "en", "license": "https://creativecommons.org/licenses/by/4.0/", "abstract": "This handbook takes the reader from an empty R session to a finished study of the eight WAEMU labour markets, using ILOSTAT and World Bank data. The labour force has grown from 23 million in 1991 to 60 million in 2025. Unemployment is below 5% in seven of the eight countries, yet more than nine jobs in ten are informal in all of them. Most of the data are modelled: only 36 of 240 country-years of employment by sector, 1995–2024, rest on a national source. That matters for research. With ordinary robust errors, income growth and the move out of farming look linked (p = 0.005). A test suited to eight countries finds no reliable link (p = 0.82), and the sign reverses when Burkina Faso is left out. The package includes the data, all the R code, 30 figures, 13 tables and an independent check in Python.", "url": "https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/", "keywords": ["labour markets", "WAEMU", "West Africa", "ILOSTAT", "R", "informal employment", "structural transformation", "panel data", "wild cluster bootstrap", "replication"], "encoding": {"@type": "MediaObject", "contentUrl": "https://jeanndenzako.github.io/papers/waemu-labour-market-handbook.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "The Policy Vector", "url": "https://jeanndenzako.github.io/"}}</script>
+<link rel="icon" type="image/svg+xml" href="/assets/logo-mark.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="/assets/logo-mark.png">
+<link rel="apple-touch-icon" href="/assets/logo-mark.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#14212e,#e6edf5);--mute:light-dark(#51606f,#9fb0c2);--blue:light-dark(#004C97,#6aa8ea);--soft:light-dark(#eef4fa,#112235)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:#004C97;color:#fff;padding:12px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:16px}header a{color:#fff;text-decoration:none;font-weight:700}header img{display:block}@media(max-width:460px){header .n{display:none}}
+main{max-width:820px;margin:0 auto;padding:40px max(5vw,16px) 64px}
+.k{color:#E87722;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(26px,3.6vw,38px);line-height:1.15;color:var(--blue);margin:.3em 0 .4em}
+.by{color:var(--mute);margin:0 0 24px}.by a{color:inherit}
+h2{font-size:20px;margin:28px 0 8px}
+.btn{display:inline-block;background:#004C97;color:#fff;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none}
+.cite{background:var(--soft);padding:14px 18px;border-radius:8px;font-size:15px}
+a{color:var(--blue)}a:focus-visible{outline:3px solid #E87722;outline-offset:2px}
+h1,.k{color:light-dark(#137B72,#5cc4b8)}.btn{background:#137B72}.sub{font-size:19px;color:var(--mute);margin:0 0 14px}
+</style>
+</head>
+<body>
+<header><a href="/" aria-label="The Policy Vector"><img src="/assets/logo-on-blue.svg" alt="" width="229" height="40"></a><a class="n" href="/">Jean Ndenzako</a></header>
+<main>
+<div class="k">Handbook · 24 December 2026</div>
+<h1>Applied Labour Market Analysis with R and ILOSTAT</h1>
+<p class="sub">A replication handbook for the West African Economic and Monetary Union (WAEMU)</p>
+<p class="by"><a href="/" rel="author">Jean Ndenzako</a> · 54 pages</p>
+<p><a class="btn" href="/papers/waemu-labour-market-handbook.pdf">Download the PDF</a></p>
+
+
+<h2>Abstract</h2>
+<p>This handbook takes the reader from an empty R session to a finished study of the eight WAEMU labour markets, using ILOSTAT and World Bank data. The labour force has grown from 23 million in 1991 to 60 million in 2025. Unemployment is below 5% in seven of the eight countries, yet more than nine jobs in ten are informal in all of them. Most of the data are modelled: only 36 of 240 country-years of employment by sector, 1995–2024, rest on a national source. That matters for research. With ordinary robust errors, income growth and the move out of farming look linked (p = 0.005). A test suited to eight countries finds no reliable link (p = 0.82), and the sign reverses when Burkina Faso is left out. The package includes the data, all the R code, 30 figures, 13 tables and an independent check in Python.</p>
+<p><strong>Keywords:</strong> labour markets, WAEMU, West Africa, ILOSTAT, R, informal employment, structural transformation, panel data, wild cluster bootstrap, replication</p>
+<p><strong>JEL classification:</strong> C23, C81, E24, J21, J46, O55</p>
+<h2>Replication package</h2>
+<p><a href="/papers/waemu-labour-market-handbook-replication.zip" download>Data, R code, Python check, figures, tables and the Word version of the handbook</a> (ZIP, 39 MB)</p>
+<h2>Reuse</h2>
+<p>The paper and the results are licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may share and adapt them, including commercially, if you credit the author, link to the licence and indicate any changes. The code is under the <a href="https://opensource.org/license/mit">MIT</a> licence: you may use and modify it freely if you keep the copyright notice.</p>
+<h2>Suggested citation</h2>
+<p class="cite">Ndenzako, J. (2026). <em>Applied Labour Market Analysis with R and ILOSTAT</em>. The Policy Vector Handbook. https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/</p>
+<p><a href="/#research">← All research</a></p>
+</main>
+</body>
+</html>

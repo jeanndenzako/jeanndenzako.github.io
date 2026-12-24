@@ -1,5 +1,33 @@
 [
  {
+  "slug": "waemu-labour-market-handbook",
+  "pdf": "waemu-labour-market-handbook.pdf",
+  "lang": "en",
+  "date": "2026-12-24",
+  "n": 54,
+  "tag": "EN",
+  "style": "green",
+  "title": "Applied Labour Market Analysis with R and ILOSTAT",
+  "subtitle": "A replication handbook for the West African Economic and Monetary Union (WAEMU)",
+  "en": "From an empty R session to a finished labour market study of the eight WAEMU countries, with the data and all the code.",
+  "fr": "D'une session R vide à une étude complète des marchés du travail des huit pays de l'UEMOA, avec les données et tout le code (en anglais).",
+  "abstract": "This handbook takes the reader from an empty R session to a finished study of the eight WAEMU labour markets, using ILOSTAT and World Bank data. The labour force has grown from 23 million in 1991 to 60 million in 2025. Unemployment is below 5% in seven of the eight countries, yet more than nine jobs in ten are informal in all of them. Most of the data are modelled: only 36 of 240 country-years of employment by sector, 1995–2024, rest on a national source. That matters for research. With ordinary robust errors, income growth and the move out of farming look linked (p = 0.005). A test suited to eight countries finds no reliable link (p = 0.82), and the sign reverses when Burkina Faso is left out. The package includes the data, all the R code, 30 figures, 13 tables and an independent check in Python.",
+  "cover_abstract": "This handbook takes the reader from an empty R session to a finished study of the eight WAEMU labour markets, using ILOSTAT and World Bank data. The labour force has grown from 23 million in 1991 to 60 million in 2025. Unemployment is below 5% in seven of the eight countries, yet more than nine jobs in ten are informal in all of them. Most of the data are modelled: only 36 of 240 country-years of employment by sector, 1995–2024, rest on a national source. That matters for research. With ordinary robust errors, income growth and the move out of farming look linked (p = 0.005). A test suited to eight countries finds no reliable link (p = 0.82), and the sign reverses when Burkina Faso is left out. The package includes the data, all the R code, 30 figures, 13 tables and an independent check in Python.",
+  "keywords": "labour markets; WAEMU; West Africa; ILOSTAT; R; informal employment; structural transformation; panel data; wild cluster bootstrap; replication",
+  "jel": "C23, C81, E24, J21, J46, O55",
+  "replication": "waemu-labour-market-handbook-replication.zip",
+  "replication_note": "Data, R code, Python check, figures, tables and the Word version of the handbook",
+  "kicker": "Labour markets",
+  "kind": "Handbook",
+  "list_kind": {
+   "en": "Handbook",
+   "fr": "Manuel"
+  },
+  "series": "The Policy Vector Handbook",
+  "licence": "CC BY 4.0",
+  "cover": "page"
+ },
+ {
   "slug": "dialogue-public-prive-burundi",
   "pdf": "dialogue-public-prive-burundi.pdf",
   "lang": "fr",
