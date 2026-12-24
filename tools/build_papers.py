@@ -84,6 +84,10 @@ def page(p):
     cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {p.get("series", t["series"])}. {link}'
     other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
     doi_line = f'<p class="doi">DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a> (Zenodo)</p>' if p.get("doi") else ""
+    if p.get("replaces"):  # earlier paper that this one supersedes, with its own DOI
+        r = p["replaces"]
+        lab = "Remplace" if L == "fr" else "Replaces"
+        doi_line += f'<p class="doi">{lab}: <em>{e(r["title"])}</em>, DOI <a href="https://doi.org/{r["doi"]}">{r["doi"]}</a></p>'
     jel = f'<p><strong>{t["jel"]}:</strong> {e(p["jel"])}</p>' if p.get("jel") else ""
     kwp = f'<p><strong>{t["kw"]}:</strong> {e(", ".join(kws))}</p>' if kws else ""
     return f'''<!DOCTYPE html>

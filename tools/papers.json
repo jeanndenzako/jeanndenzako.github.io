@@ -75,15 +75,18 @@
   "pdf": "burundi-inflation-pass-through.pdf",
   "lang": "en",
   "date": "2026-12",
-  "n": 16,
+  "n": 12,
   "tag": "EN",
-  "title": "Short Memory, Fast Pass-Through: Inflation and the Exchange Rate in Burundi, 1966–2024",
-  "en": "How quickly exchange-rate shocks reach prices, and how long inflation lingers.",
-  "fr": "La vitesse à laquelle les chocs de change atteignent les prix et la persistance de l'inflation.",
-  "abstract": "Burundi has lived with moderate-to-high inflation for six decades, through a dollar peg, an SDR peg, civil war, a managed rate and, since 2015, a widening parallel exchange market. Using harmonised annual data from the Global Macro Database for 1966–2024, this paper asks two questions: how long do inflation shocks last, and how much of a depreciation of the official franc reaches consumer prices? Inflation has short memory. The median-unbiased first-order autocorrelation is 0.34, which implies a half-life of about eight months, and neither Bai–Perron nor sup-F tests find a break in mean inflation or in its persistence. Pass-through is high by regional standards. A 10 per cent depreciation of the official rate raises inflation by about 2.8 points in the same year and the price level by about 3.3 per cent in the long run. Since 1996 Burundi’s short-run coefficient, 0.49, is more than twice that of any other EAC member. Local projections show that the effect is front-loaded and stronger when inflation is already high. The official rate has stopped explaining inflation, though: a model fitted to 1967–2022 under-predicts 2025 inflation by 22 points, consistent with prices being set at the parallel rate. Because inflation does not feed on itself, exchange-rate unification should produce a one-off price-level shift rather than a spiral, provided monetary financing does not accommodate it.",
-  "keywords": "",
+  "title": "A Stronger Link: Exchange-Rate Pass-Through to Inflation in Burundi before and after 2006",
+  "en": "Since 2006 a depreciation has reached consumer prices far more strongly than before: 0.75 points of inflation per 1 per cent, against 0.17.",
+  "fr": "Depuis 2006, une dépréciation se transmet bien plus fortement aux prix : 0,75 point d'inflation pour 1 %, contre 0,17 auparavant.",
+  "abstract": "How much of a depreciation of the Burundi franc reaches consumer prices? Estimates for the whole period since 1967 give a modest answer, about 0.3 points of inflation for each 1 per cent depreciation of the official rate. This paper shows that the average hides two different periods. Using annual data for 1967–2024 from the Global Macro Database, I find a same-year pass-through of 0.17 before 2006 and 0.75 afterwards. The coefficient is low in each of the three earlier exchange-rate regimes, between 0.10 and 0.16, so the change belongs to the managed-rate period. A test that does not impose the date places it in 2007 and rejects a stable coefficient at the 5 per cent level, though only just. No single year accounts for the result. Allowing for the change also alters the reading of recent inflation. A model with a constant coefficient under-predicts 2023 and 2024; the split model predicts 2024 to within a point and leaves only 2025 unexplained, when inflation reached 29 per cent with almost no official depreciation. For exchange-rate unification, the recent coefficient implies a first-year price effect more than twice as large as the full-period average suggests. That figure is an upper bound if many prices already follow the parallel market.",
+  "keywords": "exchange-rate pass-through; inflation; structural change; parallel exchange market; Burundi; East African Community",
   "jel": "E31, E52, F31, O55",
-  "doi": "10.5281/zenodo.25417098"
+  "replaces": {
+   "title": "Short Memory, Fast Pass-Through: Inflation and the Exchange Rate in Burundi, 1966–2024",
+   "doi": "10.5281/zenodo.25417098"
+  }
  },
  {
   "slug": "eac-youth-unemployment-output",

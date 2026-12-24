@@ -13,3 +13,4 @@ Personal website of Jean Ndenzako (The Policy Vector), served by GitHub Pages.
 - Optional fields of an entry: `kicker` (left part of the green cover's top line), `kind` (e.g. "Commentaire" instead of "Document de travail"), `series` (name used in the suggested citation), `replication_note` (label of the ZIP link).
 - Replication files: put the ZIP in `papers/` and add `"replication": "<file>.zip"` to the entry in `tools/papers.json`; the paper page then shows a download link.
 - Licence: `"licence": "CC BY 4.0"` in an entry adds a Reuse section to that paper page (and the MIT notice for code when there is a replication ZIP).
+- `"replaces": {"title": ..., "doi": ...}` in an entry names the earlier paper that it supersedes on the paper page. Never keep the earlier paper's DOI as the `doi` of the new one.
