@@ -25,7 +25,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Jean Ndenzako","jobTitle":"Senior Development Economist","url":"https://jeanndenzako.github.io/","address":{"@type":"PostalAddress","addressLocality":"Ottawa","addressCountry":"CA"},"knowsLanguage":["en","fr","rn","sw"],"knowsAbout":["Public financial management","Macroeconomics","Labour markets","Structural transformation","Burundi","East African Community"],"email":"mailto:jndenzako20@gmail.com","sameAs":["https://www.linkedin.com/in/jean-ndenzako-a63949217/","https://x.com/HollyEude","https://github.com/jeanndenzako"]}
 </script>
-<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23004C97'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='21' fill='%23fff'%3EPV%3C/text%3E%3C/svg%3E" rel="icon"/>
+<link href="/assets/logo-mark.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/logo-mark.png" rel="icon" sizes="512x512" type="image/png"/>
+<link href="/assets/logo-mark.png" rel="apple-touch-icon"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -45,10 +47,9 @@ a{color:var(--blue)}p{margin:0 0 1em;max-width:68ch}
 header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding-inline:max(5vw,16px)}
 header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:18px;margin-right:auto}
-.logo svg{flex:none;display:block}
-.logo .rule{flex:none;width:2px;height:30px;background:#E87722}
-.logo .word{font:400 17px/1 Georgia,"Times New Roman",serif;letter-spacing:.16em;white-space:nowrap}
-@media(max-width:400px){.logo .word{font-size:15px;letter-spacing:.1em}}
+.logo img{flex:none;display:block}
+@media(max-width:400px){.logo img{height:34px;width:auto}}
+@media(max-width:760px){header .wrap{padding-top:10px}}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 10px;border-radius:6px}
 nav a:hover{background:rgba(255,255,255,.12)}
@@ -61,9 +62,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset
 <header>
 <div class="wrap">
 <a aria-label="The Policy Vector, home" class="logo" href="/">
-<svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><rect fill="#fff" height="40" width="40"></rect><text fill="#004C97" font-family="Georgia,'Times New Roman',serif" font-size="21" font-weight="700" text-anchor="middle" x="20" y="28">PV</text></svg>
-<span aria-hidden="true" class="rule"></span>
-<span class="word">POLICY VECTOR</span>
+<img alt="" height="40" src="/assets/logo-on-blue.svg" width="229"/>
 </a>
 <nav aria-label="Main">
 <a href="#about"><span>About</span></a>

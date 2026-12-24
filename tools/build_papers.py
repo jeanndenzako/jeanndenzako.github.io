@@ -104,11 +104,13 @@ def page(p):
 <meta property="og:image" content="{og}">{og_extra}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23004C97'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='21' fill='%23fff'%3EPV%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/assets/logo-mark.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="/assets/logo-mark.png">
+<link rel="apple-touch-icon" href="/assets/logo-mark.png">
 <style>
 :root{{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#14212e,#e6edf5);--mute:light-dark(#51606f,#9fb0c2);--blue:light-dark(#004C97,#6aa8ea);--soft:light-dark(#eef4fa,#112235)}}
 body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}}
-header{{background:#004C97;color:#fff;padding:14px max(5vw,16px)}}header a{{color:#fff;text-decoration:none;font-weight:700}}
+header{{background:#004C97;color:#fff;padding:12px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:16px}}header a{{color:#fff;text-decoration:none;font-weight:700}}header img{{display:block}}@media(max-width:460px){{header .n{{display:none}}}}
 main{{max-width:820px;margin:0 auto;padding:40px max(5vw,16px) 64px}}
 .k{{color:#E87722;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}}
 h1{{font-size:clamp(26px,3.6vw,38px);line-height:1.15;color:var(--blue);margin:.3em 0 .4em}}
@@ -120,7 +122,7 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 </style>
 </head>
 <body>
-<header><a href="{t["home"]}">Jean Ndenzako · The Policy Vector</a></header>
+<header><a href="{t["home"]}" aria-label="The Policy Vector"><img src="/assets/logo-on-blue.svg" alt="" width="229" height="40"></a><a class="n" href="{t["home"]}">Jean Ndenzako</a></header>
 <main>
 <div class="k">{e(p.get("kind", t["wp"]))} · {human_date(p, t)}</div>
 <h1>{e(p["title"])}</h1>{sub}
