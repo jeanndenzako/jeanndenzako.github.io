@@ -83,6 +83,8 @@
   "abstract": "How much of a depreciation of the Burundi franc reaches consumer prices? Estimates for the whole period since 1967 give a modest answer, about 0.3 points of inflation for each 1 per cent depreciation of the official rate. This paper shows that the average hides two different periods. Using annual data for 1967–2024 from the Global Macro Database, I find a same-year pass-through of 0.17 before 2006 and 0.75 afterwards. The coefficient is low in each of the three earlier exchange-rate regimes, between 0.10 and 0.16, so the change belongs to the managed-rate period. A test that does not impose the date places it in 2007 and rejects a stable coefficient at the 5 per cent level, though only just. No single year accounts for the result. Allowing for the change also alters the reading of recent inflation. A model with a constant coefficient under-predicts 2023 and 2024; the split model predicts 2024 to within a point and leaves only 2025 unexplained, when inflation reached 29 per cent with almost no official depreciation. For exchange-rate unification, the recent coefficient implies a first-year price effect more than twice as large as the full-period average suggests. That figure is an upper bound if many prices already follow the parallel market.",
   "keywords": "exchange-rate pass-through; inflation; structural change; parallel exchange market; Burundi; East African Community",
   "jel": "E31, E52, F31, O55",
+  "replication": "burundi-inflation-pass-through-replication.zip",
+  "replication_note": "R code, figures and the Global Macro Database extracts used in the paper",
   "replaces": {
    "title": "Short Memory, Fast Pass-Through: Inflation and the Exchange Rate in Burundi, 1966–2024",
    "doi": "10.5281/zenodo.25417098"
