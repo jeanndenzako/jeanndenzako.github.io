@@ -21,7 +21,8 @@ def paper_rows(lang, done):
             continue
         alt = next((q for q in PAPERS if p.get("alt") and q.get("slug") == p["alt"]), None)
         same = bool(alt and alt["pdf"] == p.get("pdf"))  # one document, one page per language
-        q = alt if same and alt["lang"] == lang else p
+        # "by_lang": two PDFs, but each home page links to the page in its own language
+        q = alt if alt and (same or p.get("by_lang")) and alt["lang"] == lang else p
         title = e(q["title"])
         if done:
             title = f'<a href="/papers/{q["slug"]}/" hreflang="{q["lang"]}">{title}</a>'
