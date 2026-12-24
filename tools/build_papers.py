@@ -94,6 +94,9 @@ def page(p):
         doi_line += f'<p class="doi">{lab}: <em>{e(r["title"])}</em>, DOI <a href="https://doi.org/{r["doi"]}">{r["doi"]}</a></p>'
     jel = f'<p><strong>{t["jel"]}:</strong> {e(p["jel"])}</p>' if p.get("jel") else ""
     kwp = f'<p><strong>{t["kw"]}:</strong> {e(", ".join(kws))}</p>' if kws else ""
+    word = ""
+    if p.get("word"):  # optional Word version next to the PDF button
+        word = f' &nbsp; <a href="/papers/{p["word"]}" download>{"Version Word" if L == "fr" else "Word version"}</a>'
     return f'''<!DOCTYPE html>
 <html lang="{L}">
 <head>
@@ -135,7 +138,7 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 <div class="k">{e(p.get("kind", t["wp"]))} · {human_date(p, t)}</div>
 <h1>{e(p["title"])}</h1>{sub}
 <p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}{NOTE.get((L, p.get("doc_lang", L)), "")}</p>
-<p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a></p>
+<p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a>{word}</p>
 {doi_line}
 {other}
 <h2>{t["abs"]}</h2>

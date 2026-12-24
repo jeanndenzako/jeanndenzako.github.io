@@ -14,4 +14,5 @@ Personal website of Jean Ndenzako (The Policy Vector), served by GitHub Pages.
 - Replication files: put the ZIP in `papers/` and add `"replication": "<file>.zip"` to the entry in `tools/papers.json`; the paper page then shows a download link.
 - Licence: `"licence": "CC BY 4.0"` in an entry adds a Reuse section to that paper page (and the MIT notice for code when there is a replication ZIP).
 - One document with a page in each language: give both entries the same `pdf`, link them with `alt`, set `"listed": false` on the second, and add `doc_lang` (language of the PDF) and `cite_title` (its real title). Each home page then links to the page in its own language.
+- `"word": "<file>.docx"` (file in `papers/`) adds a Word download next to the PDF button.
 - `"replaces": {"title": ..., "doi": ...}` in an entry names the earlier paper that it supersedes on the paper page. Never keep the earlier paper's DOI as the `doi` of the new one.
