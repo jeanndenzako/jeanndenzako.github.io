@@ -55,6 +55,8 @@ h2{font-family:inherit;color:#14212e;font-size:21px;margin:17px 0 5px} p.t{font-
 """
 BTN = {"en": ("Download the PDF", "pages"), "fr": ("Télécharger le PDF", "pages")}
 
+NOTE = {("fr", "en"): ", en anglais", ("en", "fr"): ", in French"}  # page and document in different languages
+
 def page_html(p, w, h, portrait):
     t = L[p["lang"]]
     y, m, *d = p["date"].split("-")
@@ -64,7 +66,7 @@ def page_html(p, w, h, portrait):
     return (f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS}{PAGE_CSS} body{{width:{w}px;height:{h}px}}</style>'
             f'<body class="{"port" if portrait else ""}"><div class="band">Jean Ndenzako · The Policy Vector</div>'
             f'<div class="k">{e(p.get("kind", t[1]))} · {date}</div><h1>{e(p["title"])}</h1>{sub}'
-            f'<div class="row"><span class="btn">{BTN[p["lang"]][0]}</span><span>Jean Ndenzako · {p["n"]} {BTN[p["lang"]][1]}</span></div>'
+            f'<div class="row"><span class="btn">{BTN[p["lang"]][0]}</span><span>Jean Ndenzako · {p["n"]} {BTN[p["lang"]][1]}{NOTE.get((p["lang"], p.get("doc_lang", p["lang"])), "")}</span></div>'
             f'<div><h2>{t[2]}</h2><p class="t">{e(p["abstract"])}</p></div>'
             f'<div class="f"><span></span><span>jeanndenzako.github.io</span></div>')
 

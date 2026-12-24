@@ -19,15 +19,18 @@ def paper_rows(lang, done):
     for p in PAPERS:
         if p.get("listed") is False or bool(p.get("pdf")) != done:
             continue
-        title = e(p["title"])
+        alt = next((q for q in PAPERS if p.get("alt") and q.get("slug") == p["alt"]), None)
+        same = bool(alt and alt["pdf"] == p.get("pdf"))  # one document, one page per language
+        q = alt if same and alt["lang"] == lang else p
+        title = e(q["title"])
         if done:
-            title = f'<a href="/papers/{p["slug"]}/" hreflang="{p["lang"]}">{title}</a>'
+            title = f'<a href="/papers/{q["slug"]}/" hreflang="{q["lang"]}">{title}</a>'
             kind = p.get("list_kind", {}).get(lang) or ("Document de travail" if lang == "fr" else "Working paper")
             meta = f'<span class="meta">{kind}, {p["n"]} pages</span>'
             if p.get("doi"):
                 meta += f' <span class="meta">DOI <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a></span>'
-            files = [(p["pdf"], "EN" if p.get("alt") else "")]
-            if p.get("alt"):
+            files = [(p["pdf"], "EN" if p.get("alt") and not same else "")]
+            if p.get("alt") and not same:
                 files.append((next(q for q in PAPERS if q.get("slug") == p["alt"])["pdf"], "FR"))
             lab = "Lire le PDF" if lang == "fr" else "Read the PDF"
             pdf = '<span class="dl">' + ", ".join(

@@ -29,6 +29,8 @@ def human_date(p, t):
     s = f'{t["month"][m]} {y}'
     return f"{int(d[0])} {s}" if d else s
 
+NOTE = {("fr", "en"): ", en anglais", ("en", "fr"): ", in French"}  # page and document in different languages
+
 def page(p):
     L = p["lang"]; t = T[L]
     url = f'{SITE}/papers/{p["slug"]}/'
@@ -41,12 +43,12 @@ def page(p):
         head_alt = (f'<link rel="alternate" hreflang="{L}" href="{url}">\n'
                     f'<link rel="alternate" hreflang="{alt["lang"]}" href="{SITE}/papers/{alt["slug"]}/">\n')
     cite_tags = "\n".join(filter(None, [
-        f'<meta name="citation_title" content="{e(p["title"])}">',
+        f'<meta name="citation_title" content="{e(p.get("cite_title", p["title"]))}">',
         f'<meta name="citation_author" content="Ndenzako, Jean">',
         f'<meta name="citation_publication_date" content="{p["date"].replace("-", "/")}">',
         f'<meta name="citation_online_date" content="{p["date"].replace("-", "/")}">',
         f'<meta name="citation_technical_report_institution" content="The Policy Vector">',
-        f'<meta name="citation_language" content="{L}">',
+        f'<meta name="citation_language" content="{p.get("doc_lang", L)}">',
         f'<meta name="citation_pdf_url" content="{pdf}">',
         f'<meta name="citation_doi" content="{p["doi"]}">' if p.get("doi") else "",
         f'<meta name="citation_abstract_html_url" content="{url}">',
@@ -82,8 +84,8 @@ def page(p):
         rep = f'\n<h2>{t["rep"]}</h2>\n<p><a href="/papers/{p["replication"]}" download>{p.get("replication_note", t["repd"])}</a> (ZIP, {kb} {unit})</p>'
     if p.get("licence") == "CC BY 4.0":
         rep += f'\n<h2>{t["lic"]}</h2>\n<p>{t["lict"]}{t["licc"] if p.get("replication") else ""}</p>'
-    link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else url
-    cite = f'Ndenzako, J. ({year}). <em>{e(p["title"])}</em>. {p.get("series", t["series"])}. {link}'
+    link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else (f'{SITE}/papers/{p["alt"]}/' if p.get("cite_title") and alt else url)
+    cite = f'Ndenzako, J. ({year}). <em>{e(p.get("cite_title", p["title"]))}</em>. {p.get("series", t["series"])}. {link}'
     other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
     doi_line = f'<p class="doi">DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a> (Zenodo)</p>' if p.get("doi") else ""
     if p.get("replaces"):  # earlier paper that this one supersedes, with its own DOI
@@ -132,7 +134,7 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 <main>
 <div class="k">{e(p.get("kind", t["wp"]))} · {human_date(p, t)}</div>
 <h1>{e(p["title"])}</h1>{sub}
-<p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}</p>
+<p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}{NOTE.get((L, p.get("doc_lang", L)), "")}</p>
 <p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a></p>
 {doi_line}
 {other}
