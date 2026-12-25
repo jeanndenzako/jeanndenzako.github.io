@@ -97,6 +97,8 @@ def page(p):
     word = ""
     if p.get("word"):  # optional Word version next to the PDF button
         word = f' &nbsp; <a href="/papers/{p["word"]}" download>{"Version Word" if L == "fr" else "Word version"}</a>'
+    if p.get("excel"):  # optional Excel model next to the PDF button
+        word += f' &nbsp; <a href="/papers/{p["excel"]}" download>{"Modèle Excel" if L == "fr" else "Excel model"}</a>'
     return f'''<!DOCTYPE html>
 <html lang="{L}">
 <head>

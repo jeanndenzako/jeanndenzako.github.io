@@ -15,7 +15,10 @@
   "cover_abstract": "Ce document relie l’analyse sectorielle de l’éducation à la simulation financière et l’applique au Bénin avec des données publiques. Le coefficient d’efficacité interne du primaire était de 0,64 en 2021, contre 0,79 visé, et les acquis en fin de primaire ont reculé entre 2019 et 2025. À politique inchangée, l’éducation demanderait 3,5 % du PIB en 2035. Réduire de moitié les abandons et les redoublements porterait l’effort à 4,2 %, et l’achèvement universel du primaire à 5,1 %. Ces résultats dépendent d’hypothèses ; ce ne sont pas des prévisions.",
   "keywords": "analyse sectorielle de l’éducation; simulation financière; efficacité interne; financement de l’éducation; Bénin",
   "jel": "C53, H52, I21, I22, I25, O55",
-  "kicker": "Économie de l’éducation"
+  "kicker": "Économie de l’éducation",
+  "excel": "education-benin-modele-simulation.xlsx",
+  "replication": "education-benin-replication.zip",
+  "replication_note": "Données, code R, texte source et modèle Excel"
  },
  {
   "slug": "ecowas-labour-market-handbook",
