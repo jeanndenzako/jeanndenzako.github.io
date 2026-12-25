@@ -27,7 +27,7 @@ def paper_rows(lang, done):
         if done:
             title = f'<a href="/papers/{q["slug"]}/" hreflang="{q["lang"]}">{title}</a>'
             kind = p.get("list_kind", {}).get(lang) or ("Document de travail" if lang == "fr" else "Working paper")
-            meta = f'<span class="meta">{kind}, {p["n"]} pages</span>'
+            meta = f'<span class="meta">{kind}, {q["n"]} pages</span>'
             if p.get("doi"):
                 meta += f' <span class="meta">DOI <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a></span>'
             files = [(p["pdf"], "EN" if p.get("alt") and not same else "")]
