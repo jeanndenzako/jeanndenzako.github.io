@@ -1,5 +1,23 @@
 [
  {
+  "slug": "education-benin-diagnostic-budget",
+  "pdf": "education-benin-diagnostic-budget.pdf",
+  "lang": "fr",
+  "date": "2026-12-25",
+  "n": 23,
+  "tag": "FR",
+  "style": "green",
+  "title": "Du diagnostic au budget : analyse sectorielle et simulation financière de l’éducation au Bénin, 2025-2035",
+  "subtitle": "Une méthode reproductible, appliquée à des données publiques",
+  "en": "Education sector analysis and financial simulation for Benin: spending needs in 2035 range from 3.5% of GDP on current trends to 5.1% for universal primary completion (in French).",
+  "fr": "Analyse sectorielle et simulation de l’éducation au Bénin : l’effort public requis en 2035 va de 3,5 % du PIB à politique inchangée à 5,1 % pour l’achèvement universel du primaire.",
+  "abstract": "Un plan d’éducation vaut par le lien entre ce qu’il constate, ce qu’il promet et ce que l’État peut payer. Ce document propose une méthode reproductible qui relie l’analyse sectorielle à la simulation financière et l’applique au Bénin avec des données publiques. Les effectifs par classe, absents des tableaux courants, sont reconstitués à partir des redoublants et des taux de redoublement ; ils redonnent exactement les totaux publiés. Le diagnostic montre un coefficient d’efficacité interne du primaire de 0,64, contre 0,79 visé pour 2021 par le plan sectoriel, et un recul des acquis en fin de primaire entre 2019 et 2025. Le modèle, calé sur le budget 2025, retrouve à 1,5 % près les effectifs déduits des taux officiels de 2023 à 2025. À politique inchangée, l’éducation demanderait 3,5 % du PIB en 2035, autant qu’en 2025. Réduire de moitié les abandons et les redoublements porterait l’effort à 4,2 %, et l’achèvement universel du primaire à 5,1 %. Le salaire moyen, la part d’enfants qui passent au collège et la croissance pèsent plus sur ce résultat que le coût des salles de classe.",
+  "cover_abstract": "Ce document relie l’analyse sectorielle de l’éducation à la simulation financière et l’applique au Bénin avec des données publiques. Le coefficient d’efficacité interne du primaire était de 0,64 en 2021, contre 0,79 visé, et les acquis en fin de primaire ont reculé entre 2019 et 2025. À politique inchangée, l’éducation demanderait 3,5 % du PIB en 2035. Réduire de moitié les abandons et les redoublements porterait l’effort à 4,2 %, et l’achèvement universel du primaire à 5,1 %. Ces résultats dépendent d’hypothèses ; ce ne sont pas des prévisions.",
+  "keywords": "analyse sectorielle de l’éducation; simulation financière; efficacité interne; financement de l’éducation; Bénin",
+  "jel": "C53, H52, I21, I22, I25, O55",
+  "kicker": "Économie de l’éducation"
+ },
+ {
   "slug": "ecowas-labour-market-handbook",
   "pdf": "ecowas-labour-market-handbook.pdf",
   "lang": "en",
