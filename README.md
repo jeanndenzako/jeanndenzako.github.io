@@ -16,3 +16,4 @@ Personal website of Jean Ndenzako (The Policy Vector), served by GitHub Pages.
 - One document with a page in each language: give both entries the same `pdf`, link them with `alt`, set `"listed": false` on the second, and add `doc_lang` (language of the PDF) and `cite_title` (its real title). Each home page then links to the page in its own language.
 - `"word": "<file>.docx"` (file in `papers/`) adds a Word download next to the PDF button; `"excel": "<file>.xlsx"` adds an Excel model the same way.
 - `"replaces": {"title": ..., "doi": ...}` in an entry names the earlier paper that it supersedes on the paper page. Never keep the earlier paper's DOI as the `doi` of the new one.
+- `"slides": "<file>.pdf"` (file in `papers/`) adds a Slides link on the paper page and in the home-page list; `"og_image": "og.png"` uses that file in `papers/<slug>/` (1200x630) as the link preview.

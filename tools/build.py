@@ -36,6 +36,8 @@ def paper_rows(lang, done):
             lab = "Lire le PDF" if lang == "fr" else "Read the PDF"
             pdf = '<span class="dl">' + ", ".join(
                 f'<a href="/papers/{f}" target="_blank" rel="noopener">{lab}{" (" + l + ")" if l else ""}</a>' for f, l in files) + "</span>"
+            if p.get("slides"):
+                pdf += f' <span class="dl"><a href="/papers/{p["slides"]}" target="_blank" rel="noopener">{"Présentation" if lang == "fr" else "Slides"}</a></span>'
         else:
             meta = pdf = ""
         cls = ' fr-t' if p["tag"] == "FR" else ""

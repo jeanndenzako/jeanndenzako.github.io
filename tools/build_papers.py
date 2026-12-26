@@ -67,7 +67,11 @@ def page(p):
     og = f"{SITE}/assets/og-card.png"
     og_extra = css_extra = ""
     og_file = "og-page.png" if p.get("cover") == "page" else "og.png"
-    if green and (ROOT / "papers" / p["slug"] / og_file).exists():
+    if p.get("og_image"):  # ready-made 1200x630 link preview in papers/<slug>/
+        green_og, og_file = True, p["og_image"]
+    else:
+        green_og = green
+    if green_og and (ROOT / "papers" / p["slug"] / og_file).exists():
         og = f"{url}{og_file}"
         og_extra = (f'\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
                     f'\n<meta property="og:image:alt" content="{e(p["title"])}: {e(p.get("kind", t["wp"]).lower())}, Jean Ndenzako">'
@@ -99,6 +103,8 @@ def page(p):
         word = f' &nbsp; <a href="/papers/{p["word"]}" download>{"Version Word" if L == "fr" else "Word version"}</a>'
     if p.get("excel"):  # optional Excel model next to the PDF button
         word += f' &nbsp; <a href="/papers/{p["excel"]}" download>{"Modèle Excel" if L == "fr" else "Excel model"}</a>'
+    if p.get("slides"):  # optional presentation next to the PDF button
+        word += f' &nbsp; <a href="/papers/{p["slides"]}">{"Présentation (PDF)" if L == "fr" else "Slides (PDF)"}</a>'
     return f'''<!DOCTYPE html>
 <html lang="{L}">
 <head>
