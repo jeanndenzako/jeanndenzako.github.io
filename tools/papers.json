@@ -13,7 +13,10 @@
   "fr": "Le Burundi collecte environ 88 % de sa capacité fiscale estimée, pour une médiane de 85 % sur 45 pays, mais son rang dépend de la source du PIB (en anglais).",
   "abstract": "Tax effort compares the taxes a country collects with the amount its economic structure would allow. This paper sets out how to estimate it with a stochastic frontier and tests how far the result depends on sampling uncertainty and on the data, using 45 Sub-Saharan African countries over 2000–2024 and a parallel model of revenue excluding grants to 2025. Burundi serves as the worked example. It collected on average 88% of its estimated capacity in 2015–2024, against a regional median of 85%, but its rank, 15th of 45, falls between 8th and 23rd in 90% of bootstrap samples. Among the six East African Community members in the sample, only Burundi has clearly lost ground since 2021, from 90% to 84%. The GDP series matters as well. World Bank and IMF estimates of nominal GDP agree within 1% on average for 27 of the 45 countries, while for Burundi they differ by up to 23%. When World Bank GDP is used for every country, Burundi drops to 21st. Tax effort scores should be published with their interval, their tax database and their GDP series.",
   "keywords": "tax effort; tax capacity; stochastic frontier; national accounts; Burundi; East African Community; Sub-Saharan Africa",
-  "jel": "C23, E01, H20, O23, O55"
+  "jel": "C23, E01, H20, O23, O55",
+  "replication": "tax-effort-sub-saharan-africa-replication.zip",
+  "replication_note": "R code, data extracts, results and figures",
+  "licence": "CC BY 4.0"
  },
  {
   "slug": "education-benin-diagnostic-budget",
