@@ -173,7 +173,7 @@ for p in PAPERS:
 
 # sitemap: home pages, briefs (EN/FR pairs) and paper pages
 pair = lambda a, b: [(a, (a, b)), (b, (a, b))]
-entries = pair(SITE + "/", SITE + "/fr/") + pair(SITE + "/briefs/women-in-management/", SITE + "/fr/notes/femmes-encadrement/") + urls
+entries = pair(SITE + "/", SITE + "/fr/") + pair(SITE + "/briefs/burundian-economy-six-charts-2026/", SITE + "/fr/notes/economie-burundaise-six-graphiques-2026/") + pair(SITE + "/briefs/women-in-management/", SITE + "/fr/notes/femmes-encadrement/") + urls
 xml = ['<?xml version="1.0" encoding="UTF-8"?>',
        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 for loc, alts in entries:

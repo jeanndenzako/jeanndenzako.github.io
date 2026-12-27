@@ -14,6 +14,46 @@ NB = "\u00a0"
 
 BRIEFS = [
     dict(
+        no="2026/02", date_en="27 December 2026", date_fr="27" + NB + "décembre 2026", iso="2026-12-27",
+        slug="burundian-economy-six-charts-2026", slug_fr="economie-burundaise-six-graphiques-2026",
+        pdf_en="/briefs/PV-brief-2026-02-burundian-economy-six-charts.pdf", pages_en=4,
+        pdf_fr="/fr/notes/PV-note-2026-02-economie-burundaise-six-graphiques.pdf", pages_fr=4,
+        en=dict(
+            kicker='Macroeconomics · Burundi · East Africa',
+            title='The Burundian economy in six charts, 2026',
+            lede='Burundi recovered some stability in 2026: inflation came down, the external deficit narrowed and the debt ratio fell. But inflation picked up again late in the year, gold receipts dropped, and income per person is still lower than in 1990.',
+            msgs=[
+                'Inflation fell from 45.5% in April 2025 to 7.7% in September 2026, then rose to 14.6% in November. Food inflation went from 1.7% to 13.0% in two months.',
+                'Gold carried the external recovery of 2025. From January to April 2026 it earned only $8 million, against $43 million a year earlier, and reserves covered just 1.5 months of imports.',
+                'The IMF debt ratio fell from 68.5% to 42% of GDP between 2022 and 2025. Inflation explains the fall, not repayment, and the World Bank figure is 67%.',
+                'GDP per person is still 27% below its 1990 level. In Rwanda, it has tripled.',
+            ],
+            figs=[("fig1.png", 'Figure 1. Inflation in Burundi, 2022–2026'),
+                  ("fig2.png", 'Figure 2. Burundian francs per US dollar, official and parallel rates, 2021–2026'),
+                  ("fig3.png", 'Figure 3. Burundi’s goods exports, 2021–2026'),
+                  ("fig4.png", 'Figure 4. Burundi’s current account deficit and official reserves, 2015–2027'),
+                  ("fig5.png", 'Figure 5. Public debt in Burundi, 2015–2027'),
+                  ("fig6.png", 'Figure 6. GDP per person in six EAC countries, 1990–2025')],
+        ),
+        fr=dict(
+            kicker='Macroéconomie · Burundi · Afrique de l’Est',
+            title='L’économie burundaise en six graphiques, 2026',
+            lede='En 2026, le Burundi a retrouvé un peu de stabilité\xa0: l’inflation a reflué, le déficit extérieur s’est réduit et le ratio de dette a baissé. Mais l’inflation est repartie en fin d’année, les recettes de l’or ont chuté et le revenu par habitant reste inférieur à celui de 1990.',
+            msgs=[
+                'L’inflation est tombée de 45,5\xa0% en avril 2025 à 7,7\xa0% en septembre 2026, avant de remonter à 14,6\xa0% en novembre. L’alimentation est passée de 1,7\xa0% à 13,0\xa0% en deux mois.',
+                'L’or a porté le rebond extérieur de 2025. De janvier à avril 2026, il n’a rapporté que 8\xa0millions de dollars, contre 43\xa0millions un an plus tôt, et les réserves ne couvraient que 1,5\xa0mois d’importations.',
+                'Le ratio de dette du FMI a reculé de 68,5\xa0% à 42\xa0% du PIB entre 2022 et 2025. L’inflation explique cette baisse, pas le remboursement, et la Banque mondiale retient 67\xa0%.',
+                'Le PIB par habitant reste 27\xa0% sous son niveau de 1990. Au Rwanda, il a triplé.',
+            ],
+            figs=[("fig1.png", 'Graphique 1. L’inflation au Burundi, 2022-2026'),
+                  ("fig2.png", 'Graphique 2. Francs burundais pour un dollar, taux officiel et parallèle, 2021-2026'),
+                  ("fig3.png", 'Graphique 3. Exportations de biens du Burundi, 2021-2026'),
+                  ("fig4.png", 'Graphique 4. Déficit du compte courant et réserves officielles du Burundi, 2015-2027'),
+                  ("fig5.png", 'Graphique 5. La dette publique du Burundi, 2015-2027'),
+                  ("fig6.png", 'Graphique 6. PIB par habitant dans six pays de l’EAC, 1990-2025')],
+        ),
+    ),
+    dict(
         no="2026/01", date_en="18 December 2026", date_fr="18" + NB + "décembre 2026", iso="2026-12-18",
         slug="women-in-management", slug_fr="femmes-encadrement",
         pdf_en="/briefs/PV-brief-2026-01-women-in-management.pdf", pages_en=6,
