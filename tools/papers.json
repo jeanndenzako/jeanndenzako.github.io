@@ -16,7 +16,8 @@
   "jel": "C23, E01, H20, O23, O55",
   "replication": "tax-effort-sub-saharan-africa-replication.zip",
   "replication_note": "R code, data extracts, results and figures",
-  "licence": "CC BY 4.0"
+  "licence": "CC BY 4.0",
+  "theme": "fiscal"
  },
  {
   "slug": "education-benin-diagnostic-budget",
@@ -37,7 +38,8 @@
   "kicker": "Économie de l’éducation",
   "excel": "education-benin-modele-simulation.xlsx",
   "replication": "education-benin-replication.zip",
-  "replication_note": "Données, code R, texte source et modèle Excel"
+  "replication_note": "Données, code R, texte source et modèle Excel",
+  "theme": "jobs"
  },
  {
   "slug": "ecowas-labour-market-handbook",
@@ -68,7 +70,8 @@
   "cover": "page",
   "alt": "manuel-marche-travail-cedeao",
   "word": "ecowas-labour-market-handbook.docx",
-  "by_lang": true
+  "by_lang": true,
+  "theme": "jobs"
  },
  {
   "slug": "manuel-marche-travail-cedeao",
@@ -95,7 +98,8 @@
   "series": "The Policy Vector Handbook",
   "licence": "CC BY 4.0",
   "cover": "page",
-  "word": "manuel-marche-travail-cedeao.docx"
+  "word": "manuel-marche-travail-cedeao.docx",
+  "theme": "jobs"
  },
  {
   "slug": "waemu-labour-market-handbook",
@@ -126,7 +130,8 @@
   "cover": "page",
   "alt": "manuel-marche-travail-uemoa",
   "word": "waemu-labour-market-handbook.docx",
-  "by_lang": true
+  "by_lang": true,
+  "theme": "jobs"
  },
  {
   "slug": "manuel-marche-travail-uemoa",
@@ -153,7 +158,8 @@
   "series": "The Policy Vector Handbook",
   "licence": "CC BY 4.0",
   "cover": "page",
-  "word": "manuel-marche-travail-uemoa.docx"
+  "word": "manuel-marche-travail-uemoa.docx",
+  "theme": "jobs"
  },
  {
   "slug": "dialogue-public-prive-burundi",
@@ -176,7 +182,8 @@
   "kicker": "Secteur privé et investissement",
   "kind": "Commentaire",
   "series": "Commentaire, The Policy Vector",
-  "cover": "page"
+  "cover": "page",
+  "theme": "firms"
  },
  {
   "slug": "burundi-exchange-rate-unification",
@@ -195,7 +202,8 @@
   "keywords": "Burundi; parallel exchange market; exchange rate unification; DSGE; inflation; credibility; international reserves",
   "jel": "E31, E52, F31, F41",
   "replication": "burundi-exchange-rate-unification-replication.zip",
-  "licence": "CC BY 4.0"
+  "licence": "CC BY 4.0",
+  "theme": "money"
  },
  {
   "slug": "burundi-depreciation-cause-pass-through",
@@ -209,7 +217,8 @@
   "fr": "La création monétaire fait monter les prix sans modifier le taux officiel ; l'effet des dépréciations dues aux pénuries de devises est plus difficile à établir.",
   "abstract": "A depreciation is often expected to raise prices mainly when money creation lies behind it. I examine this for Burundi, where the central bank has administered the exchange rate for six decades and foreign-exchange shortages recur. A Bayesian structural vector autoregression on annual data for 1968–2022 separates depreciations driven by money creation from those driven by shortages, using sign restrictions and then narrative restrictions drawn from International Monetary Fund documents on 1997–1999. The standard approach ranks money creation first with probability 0.89, but the restrictions alone give 0.83, and the ranking fades once the money shock is no longer required to raise prices. Treating 1997 and 1998 as shortage years lifts median pass-through from shortages from zero to between 0.21 and 0.33, a result that rests on 1997. Official-rate pass-through is 0.25 if the rate can affect prices within the year and 0.04 if it cannot. One result holds under all five orderings tested: money creation raises prices, by about 2.2 per cent for a 10 per cent rise in base money in the main ordering, while the official rate does not weaken. Annual data thus support restraint in money creation, but not the claim that a devaluation without it would leave prices alone. Studies of shock-dependent pass-through should report what their restrictions imply before any data are used.",
   "keywords": "exchange-rate pass-through; foreign-exchange shortage; monetary financing; sign restrictions; narrative identification; Burundi",
-  "jel": "C32, E31, E51, F31, O55"
+  "jel": "C32, E31, E51, F31, O55",
+  "theme": "money"
  },
  {
   "slug": "premature-deindustrialisation-africa",
@@ -224,7 +233,9 @@
   "abstract": "Rodrik (2016) showed that developing countries now reach their manufacturing peak at lower incomes, and with fewer factory workers, than earlier industrialisers. This paper asks whether Sub-Saharan Africa fits that pattern. It uses sectoral employment from the GGDC/UNU-WIDER Economic Transformation Database for 18 Sub-Saharan African economies over 1990–2018, matched to GDP per capita from the Global Macro Database. A quadratic model with country fixed effects places the turning point of the manufacturing employment share at about USD 990 per person (95 percent interval 560– 1,770), well below the USD 2,340 estimated for 21 Asian economies and the USD 2,840 for nine Latin American ones. That result is fragile. It rests on four upper-middle-income southern African economies, led by Mauritius, whose manufacturing shares have fallen for two decades; without them the curvature disappears. Elsewhere the manufacturing share has risen with income. Thirteen of the 18 economies raised it between 2000 and 2018, and the employment-weighted share went from 5.9 to 8.2 percent. A McMillan–Rodrik decomposition finds that structural change added about 1.5 percentage points a year to labour productivity growth, but most of the labour leaving agriculture went into trade and other services, and manufacturing’s productivity lead over the rest of the economy narrowed. On this evidence most of Sub-Saharan Africa is not deindustrialising before it industrialises. The trouble is that the factory jobs it is adding are fewer, and less productive relative to the rest of the economy, than the Asian path would require.",
   "keywords": "premature deindustrialisation; structural transformation; Sub-Saharan Africa; manufacturing employment; Economic Transformation Database; McMillan–Rodrik decomposition",
   "jel": "O14, O55, L60, J21",
-  "doi": "10.5281/zenodo.25416953"
+  "doi": "10.5281/zenodo.25416953",
+  "theme": "firms",
+  "history": "First draft: June 2026. Rebuilt on new data: December 2026."
  },
  {
   "slug": "burundi-inflation-pass-through",
@@ -244,7 +255,8 @@
   "replaces": {
    "title": "Short Memory, Fast Pass-Through: Inflation and the Exchange Rate in Burundi, 1966–2024",
    "doi": "10.5281/zenodo.25417098"
-  }
+  },
+  "theme": "money"
  },
  {
   "slug": "eac-youth-unemployment-output",
@@ -259,7 +271,9 @@
   "abstract": "Is youth unemployment a useful signal of labor market frictions in low-income regional blocs? Using 2000–2025 data for six East African Community members, we treat cross-sectional dependence directly, test for level relationships country by country and estimate a panel VAR by GMM. No country shows a stable long-run link between output and youth unemployment; output tracks a regional common factor. A one-point unemployment shock moves output by 0.03 percent after ten years (90 percent interval −0.17 to 0.22), though unemployment predicts inflation and growth volatility. Where three-quarters of workers are in vulnerable employment, open unemployment is the wrong signal of labor market frictions.",
   "keywords": "labor market frictions; youth unemployment; East African Community; panel VAR; cross-sectional dependence; bounds testing",
   "jel": "E24, E32, J64, O55, C33",
-  "doi": "10.5281/zenodo.25417100"
+  "doi": "10.5281/zenodo.25417100",
+  "theme": "jobs",
+  "history": "First draft: November 2026. This version: December 2026."
  },
  {
   "slug": "verdict-cjea-amnistie-burundi",
@@ -274,7 +288,8 @@
   "abstract": "La Cour de justice de l'Afrique de l'Est a jugé inconstitutionnel le troisième mandat du président Pierre Nkurunziza, ce qui change la qualification des événements de mai 2015. Ce document examine, à partir de l'économie politique des transitions post-conflit et des modèles d'engagement crédible d'Acemoglu et Robinson, ce qu'une amnistie des accusés de 2015 apporterait au Burundi : le retour des compétences et des capitaux de la diaspora, la restauration de la confiance et la relance de l'investissement.",
   "keywords": "Burundi, Cour de justice de l'Afrique de l'Est, amnistie, réconciliation, engagement crédible, économie politique",
   "jel": "",
-  "doi": "10.5281/zenodo.25417102"
+  "doi": "10.5281/zenodo.25417102",
+  "theme": "fiscal"
  },
  {
   "slug": "corruption-control-convergence",
@@ -290,7 +305,8 @@
   "abstract": "Poor countries are supposed to grow faster than rich ones, yet across 75 countries between 2016 and 2025 initial income explains almost none of the variation in growth of GDP per capita. This paper asks whether control of corruption is the missing conditioning variable. Using the 2026 vintage of the Worldwide Governance Indicators, I estimate Barro-type cross-country regressions in which average growth over 2016–2025 depends on income and corruption control measured in 2015, before the growth window opens. Conditional on initial income, an improvement of one standard deviation in corruption control is associated with growth faster by 1.6 percentage points a year, and the convergence coefficient turns negative and significant, implying catch-up at 1.2 per cent a year. The association holds within Africa (1.8 points), under an outlier-robust MM-estimator (1.0 point) and for each of the other five governance dimensions. It weakens to 0.7 points once four growth collapses are dropped and loses significance in a two-period panel with standard controls. About a third of it runs through investment: better corruption control goes with a rate of fixed capital formation 2.7 points of GDP higher. Within the East African Community, Rwanda’s growth lead over Burundi is about half accounted for by the model. The evidence supports treating corruption control as a condition for convergence rather than a substitute for investment.",
   "keywords": "corruption, governance, conditional convergence, economic growth, Africa, East African Community",
   "jel": "D73, H11, O43, O47, O55",
-  "doi": "10.5281/zenodo.25417104"
+  "doi": "10.5281/zenodo.25417104",
+  "theme": "fiscal"
  },
  {
   "slug": "maitrise-corruption-convergence",
@@ -307,7 +323,8 @@
   "abstract": "Les pays pauvres sont censés croître plus vite que les pays riches. Pourtant, dans un échantillon de 75 pays observés entre 2016 et 2025, le revenu initial n’explique presque rien des écarts de croissance du PIB par habitant. Nous examinons si la maîtrise de la corruption est la variable de conditionnement qui manque. À partir de la livraison 2026 des Worldwide Governance Indicators, nous estimons des régressions de croissance de type Barro dans lesquelles la croissance moyenne sur 2016–2025 dépend du revenu et de la maîtrise de la corruption mesurés en 2015, avant l’ouverture de la période. À revenu initial donné, une amélioration d’un écart-type de la maîtrise de la corruption est associée à une croissance plus rapide de 1,6 point de pourcentage par an, et le coefficient du revenu initial devient négatif et significatif, ce qui implique une convergence de 1,2 % par an. L’association se vérifie au sein de l’Afrique (1,8 point), avec un estimateur MM robuste aux valeurs aberrantes (1,0 point) et pour chacune des cinq autres dimensions de la gouvernance. Elle tombe à 0,7 point lorsque l’on écarte quatre effondrements de croissance et perd sa significativité dans un panel à deux périodes avec variables de contrôle. Environ un tiers transite par l’investissement : une meilleure maîtrise de la corruption va de pair avec un taux de formation brute de capital fixe supérieur de 2,7 points de PIB. Au sein de la Communauté d’Afrique de l’Est, le modèle explique environ la moitié de l’avance de croissance du Rwanda sur le Burundi. Ces résultats invitent à considérer la maîtrise de la corruption comme une condition du rattrapage plutôt que comme un substitut à l’investissement.",
   "keywords": "corruption, gouvernance, convergence conditionnelle, croissance économique, Afrique, Communauté d’Afrique de l’Est",
   "jel": "D73, H11, O43, O47, O55",
-  "doi": "10.5281/zenodo.25417107"
+  "doi": "10.5281/zenodo.25417107",
+  "theme": "fiscal"
  },
  {
   "title": "Women's Economic Inclusion and GDP per Capita Growth in East Africa",
@@ -328,7 +345,8 @@
   "abstract": "Young Beninese who leave school face two doors: wage employment and non-wage work on their own account or in family enterprises. This paper asks how fast each door opens, for whom, and whether the second leads on to the first. Using the dated activity histories of 1,009 young people in the 2014 School-to-Work Transition Survey and the flexsurv framework for flexible parametric and multi-state survival models, I find that the hazard of entering first work is sharply front-loaded. It is close to 10 percent a month at exit from school, falls to about 1 percent a month by the end of the first year and then stays flat. A mixture cure model finds no evidence of a group that never enters work; after the first year, entry continues as a slow, steady trickle. Destination-specific models change the reading of gender and education. Women enter non-wage work about as fast as men, but their hazard of entering wage employment is roughly half of men’s, and close to a third of men’s among those with primary schooling or less. Vocational and university education multiply the wage-entry hazard by about eight while lowering, or leaving unchanged, entry into non-wage work, so for most qualifications education sorts young people between doors more than it speeds them through either one. Non-wage first work is rarely a stepping stone: the estimated monthly rate of moving on to a wage job is about 0.05 percent. The results point to policies that widen access to wage employment for women and that treat non-wage first jobs as destinations in their own right.",
   "keywords": "school-to-work transition; youth employment; competing risks; multi-state models; flexible parametric survival; gender; Benin",
   "jel": "J13, J16, J24, J46, J64, C41",
-  "doi": "10.5281/zenodo.25417109"
+  "doi": "10.5281/zenodo.25417109",
+  "theme": "jobs"
  },
  {
   "slug": "burundi-infrastructure-tax",
@@ -347,7 +365,9 @@
   "style": "green",
   "kicker": "Private sector and infrastructure",
   "cover_abstract": "What does unreliable infrastructure cost Burundian firms? In the 2025 World Bank Enterprise Survey of 161 establishments, about two-thirds call transport a major or severe obstacle, and a majority name transport or power as their most binding constraint. Firms pay for poor electricity themselves: 31% of small firms and 55% of large ones have a generator. No link with labour productivity can be detected once size and sector are held fixed, but a sample of this size can rule out only large penalties.",
-  "cover": "page"
+  "cover": "page",
+  "theme": "firms",
+  "history": "First draft: September 2026. This version: December 2026."
  },
  {
   "slug": "ecart-production-burundi",
@@ -362,7 +382,9 @@
   "abstract": "Cet article estime l’écart de production du Burundi sur la période 1960-2024 avec six méthodes, dont il expose en détail les équations et le paramétrage, puis teste ce que cet écart dit de l’emploi et de l’inflation. Les estimations divergent fortement : sur 1993-1996, l’écart moyen vaut -15,6 % selon le filtre de Hamilton mais -0,9 % selon le filtre de Hodrick-Prescott, qui absorbe l’effondrement dans la tendance. Ce dernier est aussi le moins fiable en temps réel : ses révisions sont plus amples que l’écart lui-même (rapport bruit/signal de 1,18, contre 0,29 pour le filtre de Hamilton). La loi d’Okun n’explique que 3 % des variations du chômage. Surtout, l’écart et l’inflation évoluent en sens contraire la même année : la pente contemporaine de la courbe de Phillips est négative et significative à 5 % pour trois des quatre filtres usuels, avant comme après 1993, avec des écarts calculés en temps réel et après prise en compte de la production alimentaire, du taux de change et de la masse monétaire. Une hausse de 1 % de la production alimentaire réduit l’inflation de 0,20 point. L’écart de l’année précédente, en revanche, ne dit rien de l’inflation, et sur 2005-2024 il n’améliore pas la prévision par rapport à un modèle autorégressif. Ces faits désignent des chocs qui déplacent production et prix en sens opposé, au premier rang desquels les chocs d’offre. Une règle de taux qui traiterait l’écart comme une mesure des pressions de demande pousserait la Banque de la République du Burundi à assouplir sa politique au moment où l’inflation s’accélère.",
   "keywords": "écart de production, filtres, temps réel, courbe de Phillips, loi d’Okun, chocs d’offre, politique monétaire, Burundi",
   "jel": "E32, E31, E24, E52, C22, O55",
-  "doi": "10.5281/zenodo.25417111"
+  "doi": "10.5281/zenodo.25417111",
+  "theme": "money",
+  "history": "Issu d'un projet de chapitre d'ouvrage d'octobre 2026. Cette version : décembre 2026."
  },
  {
   "title": "Croissance confisquée",

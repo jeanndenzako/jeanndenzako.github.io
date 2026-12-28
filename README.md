@@ -12,6 +12,8 @@ Personal website of Jean Ndenzako (The Policy Vector), served by GitHub Pages.
 - `"cover": "page"` in a green entry makes its link preview reproduce the paper page (blue band, PDF button, full abstract), saved as `og-page.png`, `cover-x-page.png` and `cover-linkedin-page.png`.
 - Optional fields of an entry: `kicker` (left part of the green cover's top line), `kind` (e.g. "Commentaire" instead of "Document de travail"), `list_kind` (`{"en": ..., "fr": ...}`, word shown in the home-page list instead of "Working paper"), `series` (name used in the suggested citation), `replication_note` (label of the ZIP link).
 - Replication files: put the ZIP in `papers/` and add `"replication": "<file>.zip"` to the entry in `tools/papers.json`; the paper page then shows a download link.
+- `"theme"` (required with a PDF: `money`, `jobs`, `firms` or `fiscal`) sets the home-page group; headings are in `THEMES` in `tools/build.py`.
+- `"history"`: optional line under the author with documented draft dates, in the language of the page. `date` stays the publication date.
 - Licence: `"licence": "CC BY 4.0"` in an entry adds a Reuse section to that paper page (and the MIT notice for code when there is a replication ZIP).
 - One document with a page in each language: give both entries the same `pdf`, link them with `alt`, set `"listed": false` on the second, and add `doc_lang` (language of the PDF) and `cite_title` (its real title). Each home page then links to the page in its own language.
 - `"word": "<file>.docx"` (file in `papers/`) adds a Word download next to the PDF button; `"excel": "<file>.xlsx"` adds an Excel model the same way.

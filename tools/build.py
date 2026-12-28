@@ -13,11 +13,27 @@ SRC = (ROOT / "src" / "site.html").read_text(encoding="utf-8")
 PAPERS = json.loads((ROOT / "tools" / "papers.json").read_text(encoding="utf-8"))
 
 
-def paper_rows(lang, done):
+# Order and headings of the themes on the home pages; each paper with a PDF names one in "theme"
+THEMES = [
+    ("money", "Exchange rates, prices and monetary policy", "Taux de change, prix et politique monétaire"),
+    ("jobs", "Jobs, skills and education", "Emploi, compétences et éducation"),
+    ("firms", "Firms and structural change", "Entreprises et transformation structurelle"),
+    ("fiscal", "Public finance and governance", "Finances publiques et gouvernance"),
+]
+bad = [p["slug"] for p in PAPERS if p.get("pdf") and p.get("theme") not in [t[0] for t in THEMES]]
+assert not bad, f"no valid theme: {bad}"
+
+
+def themed(lang):
+    return "".join(f'<h3 class="sub">{e(fr if lang == "fr" else en)}</h3><ul class="papers">{paper_rows(lang, True, k)}</ul>'
+                   for k, en, fr in THEMES)
+
+
+def paper_rows(lang, done, theme=None):
     """Paper list written straight into the HTML so search engines see it without JavaScript."""
     rows = []
     for p in PAPERS:
-        if p.get("listed") is False or bool(p.get("pdf")) != done:
+        if p.get("listed") is False or bool(p.get("pdf")) != done or (theme and p["theme"] != theme):
             continue
         alt = next((q for q in PAPERS if p.get("alt") and q.get("slug") == p["alt"]), None)
         same = bool(alt and alt["pdf"] == p.get("pdf"))  # one document, one page per language
@@ -60,7 +76,7 @@ PAGES = {
 
 for lang, p in PAGES.items():
     other = "fr" if lang == "en" else "en"
-    html = SRC.replace("{{LANG}}", lang).replace("{{PAPERS}}", paper_rows(lang, True)).replace("{{WIP}}", paper_rows(lang, False))
+    html = SRC.replace("{{LANG}}", lang).replace("{{PAPERS}}", themed(lang)).replace("{{WIP}}", paper_rows(lang, False))
     for k in ("URL", "HOME", "LOCALE", "TITLE", "DESC"):
         html = html.replace("{{" + k + "}}", p[k].replace('"', "&quot;"))
     html = html.replace("{{EN_CUR}}", 'aria-current="page"' if lang == "en" else "")

@@ -105,6 +105,7 @@ def page(p):
         word += f' &nbsp; <a href="/papers/{p["excel"]}" download>{"Modèle Excel" if L == "fr" else "Excel model"}</a>'
     if p.get("slides"):  # optional presentation next to the PDF button
         word += f' &nbsp; <a href="/papers/{p["slides"]}">{"Présentation (PDF)" if L == "fr" else "Slides (PDF)"}</a>'
+    hist = f'\n<p class="by">{e(p["history"], quote=False)}</p>' if p.get("history") else ""  # documented draft dates only
     return f'''<!DOCTYPE html>
 <html lang="{L}">
 <head>
@@ -145,7 +146,7 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 <main>
 <div class="k">{e(p.get("kind", t["wp"]))} · {human_date(p, t)}</div>
 <h1>{e(p["title"])}</h1>{sub}
-<p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}{NOTE.get((L, p.get("doc_lang", L)), "")}</p>
+<p class="by"><a href="{t["home"]}" rel="author">Jean Ndenzako</a> · {p["n"]} {t["pages"]}{NOTE.get((L, p.get("doc_lang", L)), "")}</p>{hist}
 <p><a class="btn" href="/papers/{p["pdf"]}">{t["pdf"]}</a>{word}</p>
 {doi_line}
 {other}
