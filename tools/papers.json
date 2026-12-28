@@ -40,7 +40,8 @@
   "excel": "education-benin-modele-simulation.xlsx",
   "replication": "education-benin-replication.zip",
   "replication_note": "Données, code R, texte source et modèle Excel",
-  "theme": "jobs"
+  "theme": "jobs",
+  "doi": "10.5281/zenodo.25719850"
  },
  {
   "slug": "ecowas-labour-market-handbook",
@@ -72,7 +73,8 @@
   "alt": "manuel-marche-travail-cedeao",
   "word": "ecowas-labour-market-handbook.docx",
   "by_lang": true,
-  "theme": "jobs"
+  "theme": "jobs",
+  "doi": "10.5281/zenodo.25719864"
  },
  {
   "slug": "manuel-marche-travail-cedeao",
@@ -100,7 +102,8 @@
   "licence": "CC BY 4.0",
   "cover": "page",
   "word": "manuel-marche-travail-cedeao.docx",
-  "theme": "jobs"
+  "theme": "jobs",
+  "doi": "10.5281/zenodo.25719866"
  },
  {
   "slug": "waemu-labour-market-handbook",
