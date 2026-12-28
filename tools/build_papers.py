@@ -18,10 +18,10 @@ BY = {p["slug"]: p for p in PAPERS if p.get("slug")}
 T = {
  "en": dict(abs="Abstract", kw="Keywords", jel="JEL classification", cite="Suggested citation", pdf="Download the PDF", rep="Replication package", repd="Code, simulation results and figures", lic="Reuse", lict='The paper and the results are licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may share and adapt them, including commercially, if you credit the author, link to the licence and indicate any changes.', licc=' The code is under the <a href="https://opensource.org/license/mit">MIT</a> licence: you may use and modify it freely if you keep the copyright notice.',
             wp="Working paper", pages="pages", back="All research", home="/", other="Version française",
-            series="The Policy Vector Working Paper", month={"12": "December"}),
+            series="The Policy Vector Working Paper", month={"10": "October", "12": "December"}),
  "fr": dict(abs="Résumé", kw="Mots-clés", jel="Classification JEL", cite="Citation suggérée", pdf="Télécharger le PDF", rep="Dossier de réplication", repd="Code, résultats des simulations et figures", lic="Réutilisation", lict="Le document et les résultats sont sous licence <a rel='license' href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a> : vous pouvez les partager et les adapter, y compris à des fins commerciales, en citant l'auteur, en renvoyant à la licence et en signalant les modifications.", licc=" Le code est sous licence <a href='https://opensource.org/license/mit'>MIT</a> : vous pouvez l'utiliser et le modifier librement en conservant la mention de copyright.",
             wp="Document de travail", pages="pages", back="Tous les travaux", home="/fr/", other="English version",
-            series="Document de travail The Policy Vector", month={"12": "décembre"}),
+            series="Document de travail The Policy Vector", month={"10": "octobre", "12": "décembre"}),
 }
 
 def human_date(p, t):
@@ -46,7 +46,7 @@ def page(p):
         f'<meta name="citation_title" content="{e(p.get("cite_title", p["title"]))}">',
         f'<meta name="citation_author" content="Ndenzako, Jean">',
         f'<meta name="citation_publication_date" content="{p["date"].replace("-", "/")}">',
-        f'<meta name="citation_online_date" content="{p["date"].replace("-", "/")}">',
+        f'<meta name="citation_online_date" content="{p.get("online", p["date"]).replace("-", "/")}">',
         f'<meta name="citation_technical_report_institution" content="The Policy Vector">',
         f'<meta name="citation_language" content="{p.get("doc_lang", L)}">',
         f'<meta name="citation_pdf_url" content="{pdf}">',

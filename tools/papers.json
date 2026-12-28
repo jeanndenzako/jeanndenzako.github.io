@@ -279,17 +279,22 @@
   "slug": "verdict-cjea-amnistie-burundi",
   "pdf": "verdict-cjea-amnistie-burundi.pdf",
   "lang": "fr",
-  "date": "2025-12-04",
-  "n": 15,
+  "date": "2026-10",
+  "n": 16,
   "tag": "FR",
-  "title": "Après le verdict de la Cour de l'EAC, peut-on encore parler de putschistes ? Pour une économie politique de la réconciliation burundaise",
-  "en": "The EACJ third-term ruling and the economics of reconciliation in Burundi.",
-  "fr": "L'arrêt de la CJEA sur le troisième mandat et l'économie de la réconciliation au Burundi.",
-  "abstract": "La Cour de justice de l'Afrique de l'Est a jugé inconstitutionnel le troisième mandat du président Pierre Nkurunziza, ce qui change la qualification des événements de mai 2015. Ce document examine, à partir de l'économie politique des transitions post-conflit et des modèles d'engagement crédible d'Acemoglu et Robinson, ce qu'une amnistie des accusés de 2015 apporterait au Burundi : le retour des compétences et des capitaux de la diaspora, la restauration de la confiance et la relance de l'investissement.",
-  "keywords": "Burundi, Cour de justice de l'Afrique de l'Est, amnistie, réconciliation, engagement crédible, économie politique",
-  "jel": "",
-  "doi": "10.5281/zenodo.25417102",
-  "theme": "fiscal"
+  "title": "Requalifier 2015 ? L'arrêt de la Cour de justice de l'Afrique de l'Est et l'économie politique d'une amnistie conditionnelle au Burundi",
+  "en": "What the 2021 EACJ ruling on the third term changes, and does not change, for those convicted over the 2015 coup attempt, and why an amnesty needs credible guarantees (in French).",
+  "fr": "Ce que l'arrêt de 2021 sur le troisième mandat change, et ne change pas, pour les condamnés de la tentative de coup d'État de 2015, et pourquoi une amnistie suppose des garanties crédibles.",
+  "abstract": "Le 25 novembre 2021, la Division d’appel de la Cour de justice de l’Afrique de l’Est a jugé que l’arrêt du 5 mai 2015 de la Cour constitutionnelle du Burundi, qui avait validé la candidature de Pierre Nkurunziza à un troisième mandat, violait la Constitution burundaise, l’Accord d’Arusha et le Traité de la Communauté. Cet article examine ce que cette décision change, et ce qu’elle ne change pas, au statut des personnes condamnées pour la tentative de coup d’État du 13 mai 2015, et en tire les conséquences économiques. Sur le plan juridique, l’arrêt ne légalise pas rétroactivement la tentative de putsch ; il établit en revanche que l’acte déclencheur de la crise était lui-même irrégulier, ce qui fragilise l’asymétrie d’une répression ne visant qu’une seule des deux irrégularités. Sur le plan analytique, nous mobilisons trois cadres : un jeu de retour sous engagement imparfait, inspiré d’Acemoglu et Robinson (2006) et de Walter (1997) ; la littérature sur le piège du conflit et le rôle des diasporas (Collier et Hoeffler, 2004 ; Collier, Hoeffler et Söderbom, 2008) ; et l’économie de la fuite des cerveaux avec externalités de capital humain. Des simulations illustratives montrent que le levier décisif n’est pas la générosité de l’amnistie mais le coût, pour l’État, de revenir sur sa parole. Les données comparatives d’Olsen, Payne et Reiter (2010) plaident pour un « équilibre de justice » associant amnistie conditionnelle, redevabilité ciblée pour les crimes les plus graves et travail de vérité, plutôt que pour l’un ou l’autre de ces instruments isolément.",
+  "keywords": "Burundi; amnistie; engagement crédible; justice transitionnelle; diaspora; fuite des cerveaux; Cour de justice de l'Afrique de l'Est",
+  "jel": "C72, D74, F22, K33, O15, O55",
+  "theme": "fiscal",
+  "online": "2026-12",
+  "history": "Première version : 4 décembre 2025. Version révisée : octobre 2026, mise en ligne en décembre 2026.",
+  "replaces": {
+   "title": "Après le verdict de la Cour de l'EAC, peut-on encore parler de putschistes ? Pour une économie politique de la réconciliation burundaise",
+   "doi": "10.5281/zenodo.25417102"
+  }
  },
  {
   "slug": "corruption-control-convergence",
