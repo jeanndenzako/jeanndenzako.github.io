@@ -17,7 +17,8 @@
   "replication": "tax-effort-sub-saharan-africa-replication.zip",
   "replication_note": "R code, data extracts, results and figures",
   "licence": "CC BY 4.0",
-  "theme": "fiscal"
+  "theme": "fiscal",
+  "doi": "10.5281/zenodo.25719832"
  },
  {
   "slug": "education-benin-diagnostic-budget",
@@ -131,7 +132,8 @@
   "alt": "manuel-marche-travail-uemoa",
   "word": "waemu-labour-market-handbook.docx",
   "by_lang": true,
-  "theme": "jobs"
+  "theme": "jobs",
+  "doi": "10.5281/zenodo.25719860"
  },
  {
   "slug": "manuel-marche-travail-uemoa",
@@ -183,7 +185,8 @@
   "kind": "Commentaire",
   "series": "Commentaire, The Policy Vector",
   "cover": "page",
-  "theme": "firms"
+  "theme": "firms",
+  "doi": "10.5281/zenodo.25719854"
  },
  {
   "slug": "burundi-exchange-rate-unification",
@@ -203,7 +206,8 @@
   "jel": "E31, E52, F31, F41",
   "replication": "burundi-exchange-rate-unification-replication.zip",
   "licence": "CC BY 4.0",
-  "theme": "money"
+  "theme": "money",
+  "doi": "10.5281/zenodo.25719834"
  },
  {
   "slug": "burundi-depreciation-cause-pass-through",
@@ -257,7 +261,8 @@
    "title": "Short Memory, Fast Pass-Through: Inflation and the Exchange Rate in Burundi, 1966–2024",
    "doi": "10.5281/zenodo.25417098"
   },
-  "theme": "money"
+  "theme": "money",
+  "doi": "10.5281/zenodo.25719826"
  },
  {
   "slug": "eac-youth-unemployment-output",
