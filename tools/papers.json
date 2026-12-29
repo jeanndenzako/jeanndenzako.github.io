@@ -271,6 +271,8 @@
  {
   "slug": "eac-youth-unemployment-output",
   "pdf": "eac-youth-unemployment-output.pdf",
+  "replication": "eac-youth-unemployment-output-replication.zip",
+  "replication_note": "Data, R code, LaTeX source and figures",
   "lang": "en",
   "date": "2026-12",
   "n": 23,
