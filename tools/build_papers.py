@@ -1,4 +1,4 @@
-"""Build one landing page per working paper, plus the sitemap, from tools/papers.json.
+"""Build one landing page per working paper from tools/papers.json.
 
 Each paper with a PDF gets /papers/<slug>/index.html carrying its title, abstract,
 keywords, a suggested citation and the Google Scholar (Highwire) citation tags
@@ -45,6 +45,7 @@ def page(p):
     cite_tags = "\n".join(filter(None, [
         f'<meta name="citation_title" content="{e(p.get("cite_title", p["title"]))}">',
         f'<meta name="citation_author" content="Ndenzako, Jean">',
+        f'<meta name="citation_author_orcid" content="https://orcid.org/0009-0002-3428-2635">',
         f'<meta name="citation_publication_date" content="{p["date"].replace("-", "/")}">',
         f'<meta name="citation_online_date" content="{p.get("online", p["date"]).replace("-", "/")}">',
         f'<meta name="citation_technical_report_institution" content="The Policy Vector">',
@@ -56,9 +57,9 @@ def page(p):
         f'<meta name="DC.creator" content="Ndenzako, Jean">',
     ]))
     ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": p["title"][:110], "name": p["title"],
-          "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "/"}, "datePublished": p["date"],
+          "author": {"@type": "Person", "@id": SITE + "/#person", "name": AUTHOR, "url": SITE + "/", "sameAs": "https://orcid.org/0009-0002-3428-2635"}, "datePublished": p["date"],
           "inLanguage": L, **({"license": "https://creativecommons.org/licenses/by/4.0/"} if p.get("licence") == "CC BY 4.0" else {}), "abstract": p["abstract"], "url": url, "keywords": kws,
-          **({"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": p["doi"]}, "sameAs": "https://doi.org/" + p["doi"]} if p.get("doi") else {}),
+          **({"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": p["doi"]}, "sameAs": ["https://doi.org/" + p["doi"], "https://zenodo.org/records/" + p["doi"].rsplit(".", 1)[1]]} if p.get("doi") else {}),
           "encoding": {"@type": "MediaObject", "contentUrl": pdf, "encodingFormat": "application/pdf"},
           "publisher": {"@type": "Organization", "name": "The Policy Vector", "url": SITE + "/"}}
     desc = p["abstract"][:157].rsplit(" ", 1)[0] + "…"
@@ -91,7 +92,7 @@ def page(p):
     link = f'<a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a>' if p.get("doi") else (f'{SITE}/papers/{p["alt"]}/' if p.get("cite_title") and alt else url)
     cite = f'Ndenzako, J. ({year}). <em>{e(p.get("cite_title", p["title"]))}</em>. {p.get("series", t["series"])}. {link}'
     other = f'<p class="alt"><a href="/papers/{alt["slug"]}/" hreflang="{alt["lang"]}">{T[L]["other"]}</a></p>' if alt else ""
-    doi_line = f'<p class="doi">DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a> (Zenodo)</p>' if p.get("doi") else ""
+    doi_line = f'<p class="doi">DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a> (<a href="https://zenodo.org/records/{p["doi"].rsplit(".", 1)[1]}">{"notice Zenodo" if L == "fr" else "Zenodo record"}</a>)</p>' if p.get("doi") else ""
     if p.get("replaces"):  # earlier paper that this one supersedes, with its own DOI
         r = p["replaces"]
         lab = "Remplace" if L == "fr" else "Replaces"
@@ -162,27 +163,10 @@ a{{color:var(--blue)}}a:focus-visible{{outline:3px solid #E87722;outline-offset:
 </html>
 '''
 
-urls = []
 for p in PAPERS:
     if not p.get("pdf"):
         continue
     out = ROOT / "papers" / p["slug"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page(p), encoding="utf-8")
-    urls.append((f'{SITE}/papers/{p["slug"]}/', None))
     print("wrote", out.relative_to(ROOT))
-
-# sitemap: home pages, briefs (EN/FR pairs) and paper pages
-pair = lambda a, b: [(a, (a, b)), (b, (a, b))]
-entries = pair(SITE + "/", SITE + "/fr/") + pair(SITE + "/briefs/burundian-economy-six-charts-2026/", SITE + "/fr/notes/economie-burundaise-six-graphiques-2026/") + pair(SITE + "/briefs/women-in-management/", SITE + "/fr/notes/femmes-encadrement/") + urls
-xml = ['<?xml version="1.0" encoding="UTF-8"?>',
-       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-for loc, alts in entries:
-    xml.append(f" <url><loc>{loc}</loc>")
-    if alts:
-        xml.append(f'  <xhtml:link rel="alternate" hreflang="en" href="{alts[0]}"/>')
-        xml.append(f'  <xhtml:link rel="alternate" hreflang="fr" href="{alts[1]}"/>')
-    xml.append(" </url>")
-xml.append("</urlset>")
-(ROOT / "sitemap.xml").write_text("\n".join(xml) + "\n", encoding="utf-8")
-print("wrote sitemap.xml with", len(entries), "URLs")

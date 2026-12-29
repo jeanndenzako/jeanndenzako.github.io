@@ -4,7 +4,9 @@ Personal website of Jean Ndenzako (The Policy Vector), served by GitHub Pages.
 
 - `src/site.html` is the only file to edit. English text goes in elements with `class="en"`, French in `class="fr"`.
 - `python3 tools/build.py` (needs `pip install beautifulsoup4`) writes the English page `index.html` and the French page `fr/index.html`. Commit all three.
-- Papers: PDFs live in `papers/`; their titles, abstracts and keywords live in `tools/papers.json`. An entry without a `pdf` appears under "In progress". After editing, run `python3 tools/build_papers.py` (writes one indexable page per paper at `/papers/<slug>/`, with Google Scholar citation tags, and rebuilds `sitemap.xml`), then `python3 tools/build.py` (writes the paper list straight into the home pages).
+- Papers: PDFs live in `papers/`; their titles, abstracts and keywords live in `tools/papers.json`. An entry without a `pdf` appears under "In progress". After editing, run `python3 tools/build_papers.py` (writes one indexable page per paper at `/papers/<slug>/`, with Google Scholar citation tags), then `python3 tools/build.py` (writes the paper list straight into the home pages).
+- Always finish with `python3 tools/build_sitemap.py`: it finds every paper and brief page and writes `sitemap.xml` with the date each page last changed, which tells Google and Bing what to revisit.
+- `<32 characters>.txt` at the root is the IndexNow key, used to tell Bing and other engines about new pages. Do not delete it.
 - Logo: `assets/logo-on-blue.svg` (site headers), `logo-on-white.svg` (documents) and `logo-mark.svg` (browser icon), with PNG copies; `tools/make_logo.py` redraws them.
 - `assets/og-card.png` is the preview image shown when the site is shared on LinkedIn or X.
 - Policy briefs: PDFs and charts live in `briefs/` (English) and `fr/notes/` (French). Each brief is one entry in `BRIEFS` in `tools/build_briefs.py`; run `python3 tools/build_briefs.py` to write its two web pages, and add a card to the `#briefs` section of `src/site.html`.

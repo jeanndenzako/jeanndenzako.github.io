@@ -46,7 +46,7 @@ def paper_rows(lang, done, theme=None):
             meta = f'<span class="meta">{kind}, {q["n"]} pages</span>'
             doi = q.get("doi") or p.get("doi")  # the DOI of the language version this page links to
             if doi:
-                meta += f' <span class="meta">DOI <a href="https://doi.org/{doi}">{doi}</a></span>'
+                meta += f' <span class="meta">DOI <a href="https://doi.org/{doi}">{doi}</a> · <a href="https://zenodo.org/records/{doi.rsplit(".", 1)[1]}">Zenodo</a></span>'
             files = [(p["pdf"], "EN" if p.get("alt") and not same else "")]
             if p.get("alt") and not same:
                 files.append((next(q for q in PAPERS if q.get("slug") == p["alt"])["pdf"], "FR"))

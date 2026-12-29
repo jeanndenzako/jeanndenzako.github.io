@@ -1,63 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
- <url><loc>https://jeanndenzako.github.io/</loc>
+ <url><loc>https://jeanndenzako.github.io/</loc><lastmod>2026-12-29</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://jeanndenzako.github.io/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/fr/</loc>
+ <url><loc>https://jeanndenzako.github.io/fr/</loc><lastmod>2026-12-29</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://jeanndenzako.github.io/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/briefs/burundian-economy-six-charts-2026/</loc>
+ <url><loc>https://jeanndenzako.github.io/briefs/burundian-economy-six-charts-2026/</loc><lastmod>2026-12-29</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/burundian-economy-six-charts-2026/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/economie-burundaise-six-graphiques-2026/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/fr/notes/economie-burundaise-six-graphiques-2026/</loc>
-  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/burundian-economy-six-charts-2026/"/>
+ <url><loc>https://jeanndenzako.github.io/briefs/women-in-management/</loc><lastmod>2026-12-29</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/women-in-management/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/femmes-encadrement/"/>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/fr/notes/economie-burundaise-six-graphiques-2026/</loc><lastmod>2026-12-29</lastmod>
   <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/economie-burundaise-six-graphiques-2026/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/burundian-economy-six-charts-2026/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/briefs/women-in-management/</loc>
-  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/women-in-management/"/>
+ <url><loc>https://jeanndenzako.github.io/fr/notes/femmes-encadrement/</loc><lastmod>2026-12-29</lastmod>
   <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/femmes-encadrement/"/>
- </url>
- <url><loc>https://jeanndenzako.github.io/fr/notes/femmes-encadrement/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/women-in-management/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/notes/femmes-encadrement/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/tax-effort-sub-saharan-africa/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/benin-school-to-work/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/education-benin-diagnostic-budget/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/burundi-depreciation-cause-pass-through/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/ecowas-labour-market-handbook/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/burundi-exchange-rate-unification/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/manuel-marche-travail-cedeao/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/burundi-inflation-pass-through/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/burundi-infrastructure-tax/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/manuel-marche-travail-uemoa/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/corruption-control-convergence/</loc><lastmod>2026-12-29</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/papers/corruption-control-convergence/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/papers/maitrise-corruption-convergence/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/dialogue-public-prive-burundi/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/dialogue-public-prive-burundi/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/burundi-exchange-rate-unification/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/eac-youth-unemployment-output/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/burundi-depreciation-cause-pass-through/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/ecart-production-burundi/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/premature-deindustrialisation-africa/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/ecowas-labour-market-handbook/</loc><lastmod>2026-12-29</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/papers/ecowas-labour-market-handbook/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/papers/manuel-marche-travail-cedeao/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/burundi-inflation-pass-through/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/education-benin-diagnostic-budget/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/eac-youth-unemployment-output/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/maitrise-corruption-convergence/</loc><lastmod>2026-12-29</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/papers/maitrise-corruption-convergence/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/papers/corruption-control-convergence/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/verdict-cjea-amnistie-burundi/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/manuel-marche-travail-cedeao/</loc><lastmod>2026-12-29</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/papers/manuel-marche-travail-cedeao/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/papers/ecowas-labour-market-handbook/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/corruption-control-convergence/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/manuel-marche-travail-uemoa/</loc><lastmod>2026-12-29</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/papers/manuel-marche-travail-uemoa/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/maitrise-corruption-convergence/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/premature-deindustrialisation-africa/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/benin-school-to-work/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/tax-effort-sub-saharan-africa/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/burundi-infrastructure-tax/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/verdict-cjea-amnistie-burundi/</loc><lastmod>2026-12-29</lastmod>
  </url>
- <url><loc>https://jeanndenzako.github.io/papers/ecart-production-burundi/</loc>
+ <url><loc>https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/</loc><lastmod>2026-12-29</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/papers/waemu-labour-market-handbook/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/papers/manuel-marche-travail-uemoa/"/>
  </url>
 </urlset>

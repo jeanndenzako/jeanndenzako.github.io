@@ -7,6 +7,7 @@ and link-preview tags for LinkedIn and X. Run after editing:
 """
 from pathlib import Path
 from html import escape
+import json
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://jeanndenzako.github.io"
@@ -160,6 +161,12 @@ def page(b, lang):
     figs = "\n".join(f'<figure><img src="{imgdir}{f}" alt="{escape(c)}" loading="lazy"><figcaption>{escape(c)}</figcaption></figure>'
                      for f, c in t["figs"])
     msgs = "\n".join(f"<li>{escape(m)}</li>" for m in t["msgs"])
+    ld = {"@context": "https://schema.org", "@type": "Report", "headline": title_plain[:110], "name": title_plain,
+          "description": desc, "url": url, "inLanguage": lang, "datePublished": b["iso"], "reportNumber": b["no"],
+          "author": {"@type": "Person", "@id": SITE + "/#person", "name": "Jean Ndenzako", "url": SITE + "/", "sameAs": "https://orcid.org/0009-0002-3428-2635"},
+          "publisher": {"@type": "Organization", "name": "The Policy Vector", "url": SITE + "/"},
+          "image": f"{SITE}{imgdir}og-card.png",
+          "encoding": {"@type": "MediaObject", "contentUrl": SITE + pdf, "encodingFormat": "application/pdf"}}
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -171,6 +178,14 @@ def page(b, lang):
 <link rel="alternate" hreflang="{lang}" href="{url}">
 <link rel="alternate" hreflang="{other}" href="{SITE + opath}">
 <meta name="author" content="Jean Ndenzako">
+<meta name="citation_title" content="{escape(title_plain)}">
+<meta name="citation_author" content="Ndenzako, Jean">
+<meta name="citation_publication_date" content="{b['iso'].replace('-', '/')}">
+<meta name="citation_technical_report_institution" content="The Policy Vector">
+<meta name="citation_technical_report_number" content="{b['no']}">
+<meta name="citation_language" content="{lang}">
+<meta name="citation_pdf_url" content="{SITE}{pdf}">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="The Policy Vector">
 <meta property="og:title" content="{escape(title_plain)}">
