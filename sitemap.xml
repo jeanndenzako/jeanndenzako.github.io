@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
- <url><loc>https://jeanndenzako.github.io/</loc><lastmod>2026-12-29</lastmod>
+ <url><loc>https://jeanndenzako.github.io/</loc><lastmod>2026-12-30</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://jeanndenzako.github.io/"/>
  </url>
- <url><loc>https://jeanndenzako.github.io/fr/</loc><lastmod>2026-12-29</lastmod>
+ <url><loc>https://jeanndenzako.github.io/fr/</loc><lastmod>2026-12-30</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://jeanndenzako.github.io/fr/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://jeanndenzako.github.io/"/>
@@ -27,6 +27,8 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://jeanndenzako.github.io/briefs/women-in-management/"/>
  </url>
  <url><loc>https://jeanndenzako.github.io/papers/benin-school-to-work/</loc><lastmod>2026-12-29</lastmod>
+ </url>
+ <url><loc>https://jeanndenzako.github.io/papers/benin-waiting-for-wage-work/</loc><lastmod>2026-12-30</lastmod>
  </url>
  <url><loc>https://jeanndenzako.github.io/papers/burundi-depreciation-cause-pass-through/</loc><lastmod>2026-12-29</lastmod>
  </url>

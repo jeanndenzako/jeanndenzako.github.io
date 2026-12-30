@@ -1,5 +1,28 @@
 [
  {
+  "slug": "benin-waiting-for-wage-work",
+  "pdf": "benin-waiting-for-wage-work.pdf",
+  "lang": "en",
+  "date": "2026-12-30",
+  "n": 17,
+  "tag": "EN",
+  "style": "green",
+  "title": "Waiting for Wage Work: Duration and Destinations of the School-to-Work Transition in Benin",
+  "subtitle": "What young people do between leaving school and a first paid job",
+  "en": "Half of Benin's school leavers have no paid job 80 months after leaving, but few of them are looking for one: many are in apprenticeship or unpaid family work.",
+  "fr": "Au Bénin, la moitié des jeunes sortis de l'école sont sans emploi rémunéré après 80 mois, mais peu en cherchent un : beaucoup sont en apprentissage ou aident leur famille (en anglais).",
+  "abstract": "How long do young people in Benin wait for a paid job after leaving school, and what do they do in the meantime? I rebuild monthly activity histories for 1,163 school leavers aged 15–29 from the 2014 School-to-Work Transition Survey. Half are still without a paid job 80 months after leaving. Little of that time is recorded as job search. Over the first seven years, unpaid family work and apprenticeship take up 27 per cent of the months without a paid job, and job search or further training 5 per cent; for the rest no work or training is recorded. If family work and apprenticeship are counted, the median wait falls to 34 months. Once I set aside people who already held a job when they left school, the monthly rate of finding one does not fall as time passes. Vocational and university leavers enter wage jobs at about three times the rate of leavers with primary schooling or less, and self-employment at about a third of it. Women’s rate of entry is 39 per cent lower than men’s for wage jobs and 52 per cent lower for apprenticeships. Recent leavers do not take measurably longer to find paid work in the raw data, but more of them enter apprenticeships. These are associations, not causal effects. They fit a labour market where credentials ration a small number of wage jobs, but one in which few of those without a paid job are visibly looking for one.",
+  "cover_abstract": "Half of Benin's school leavers are still without a paid job 80 months after leaving. Little of that time is recorded as job search. Over the first seven years, unpaid family work and apprenticeship take up 27 per cent of the months without a paid job, and job search or further training 5 per cent. The rate of finding a paid job does not fall as time passes. Women enter self-employment as fast as men, but wage jobs and apprenticeships much more slowly. These are associations in 2014 survey data, not causal effects.",
+  "keywords": "school-to-work transition; youth employment; apprenticeship; unpaid family work; competing risks; duration analysis; Benin",
+  "jel": "C41, J16, J24, J46, J64, O15, O55",
+  "kicker": "Labour economics",
+  "replication": "benin-waiting-for-wage-work-replication.zip",
+  "replication_note": "R code, text source and figures; the survey microdata are not included",
+  "theme": "jobs",
+  "licence": "CC BY 4.0",
+  "history": "First version: MPRA Paper No. 131452, 2026. This version: revised 30 December 2026."
+ },
+ {
   "slug": "tax-effort-sub-saharan-africa",
   "pdf": "tax-effort-sub-saharan-africa.pdf",
   "slides": "tax-effort-sub-saharan-africa-slides.pdf",
