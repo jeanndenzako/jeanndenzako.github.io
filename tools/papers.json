@@ -20,7 +20,8 @@
   "replication_note": "R code, text source and figures; the survey microdata are not included",
   "theme": "jobs",
   "licence": "CC BY 4.0",
-  "history": "First version: MPRA Paper No. 131452, 2026. This version: revised 30 December 2026."
+  "history": "First version: MPRA Paper No. 131452, 2026. This version: revised 30 December 2026.",
+  "doi": "10.5281/zenodo.25796181"
  },
  {
   "slug": "tax-effort-sub-saharan-africa",
