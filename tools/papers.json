@@ -1,5 +1,28 @@
 [
  {
+  "slug": "benin-school-to-work",
+  "pdf": "benin-school-to-work.pdf",
+  "lang": "en",
+  "date": "2026-12-30",
+  "n": 14,
+  "tag": "EN",
+  "style": "green",
+  "title": "Three Doors Out of School: Wage Jobs, Apprenticeship and Own or Family Work in Benin",
+  "subtitle": "Which way young people go after leaving school, and where it leads",
+  "en": "In Benin, women who leave school start their own or family work as fast as men, but enter wage jobs and apprenticeships at half the rate.",
+  "fr": "Au Bénin, les femmes sorties de l'école se lancent aussi vite que les hommes à leur compte ou en famille, mais accèdent deux fois moins vite à l'emploi salarié et à l'apprentissage (en anglais).",
+  "abstract": "Young people in Benin who leave school can enter a wage job, an apprenticeship, or self-employment and family work. I ask how fast each of these doors opens, for whom, and what lies behind it, using the dated activity histories of 1,009 school leavers in the 2014 School-to-Work Transition Survey. Half have gone through one of the doors after 56 months, but half still have no job after 81. Entry is fastest in the first months and then slow and steady: for a first job, the monthly rate falls from about 8 per cent at school exit to below 1 per cent within a year. Women take up self-employment and family work as fast as men (hazard ratio 1.06, 95 per cent interval 0.77 to 1.47), but enter wage jobs (0.50, 0.32 to 0.78) and apprenticeships (0.49, 0.29 to 0.82) at half the rate. Leavers with vocational or university education enter wage jobs about three times as fast as those with primary schooling or less who left at the same age; without that comparison the ratio is eight. What a young person does first matters for what comes next. Few reach a wage job later, whichever other door they used, and those who move on from apprenticeship mostly become self-employed. The estimates are associations, not causal effects. This paper corrects and replaces “Two Doors Out of School”, which counted apprentices as non-wage workers.",
+  "cover_abstract": "Young people in Benin who leave school can enter a wage job, an apprenticeship, or self-employment and family work. Women take up self-employment and family work as fast as men, but enter wage jobs and apprenticeships at half the rate. Vocational and university leavers enter wage jobs about three times as fast as others who left at the same age. Few people reach a wage job later if they start elsewhere, and apprentices who move on mostly become self-employed. These are associations in 2014 survey data, not causal effects.",
+  "keywords": "school-to-work transition; apprenticeship; youth employment; competing risks; duration analysis; gender; Benin",
+  "jel": "C41, J13, J16, J24, J46, J64, O15",
+  "kicker": "Labour economics",
+  "replication": "benin-school-to-work-replication.zip",
+  "replication_note": "R code, text source and figures; the survey microdata are not included",
+  "theme": "jobs",
+  "licence": "CC BY 4.0",
+  "history": "Corrects and replaces “Two Doors Out of School” (December 2026), which counted apprentices as non-wage workers. Appendix C lists the changes. This version: 30 December 2026."
+ },
+ {
   "slug": "benin-waiting-for-wage-work",
   "pdf": "benin-waiting-for-wage-work.pdf",
   "lang": "en",
@@ -373,22 +396,6 @@
   "tag": "EN",
   "en": "Panel evidence on women's labour-market inclusion and income growth.",
   "fr": "Données de panel sur l'inclusion économique des femmes et la croissance du revenu."
- },
- {
-  "slug": "benin-school-to-work",
-  "pdf": "benin-school-to-work.pdf",
-  "lang": "en",
-  "date": "2026-12",
-  "n": 23,
-  "tag": "EN",
-  "title": "Two Doors Out of School: Destination-Specific Hazards and the School-to-Work Transition in Benin",
-  "en": "How fast young Beninese leaving school move into wage work or into own-account and family work.",
-  "fr": "La vitesse à laquelle les jeunes Béninois sortis de l'école accèdent à l'emploi salarié ou au travail indépendant et familial.",
-  "abstract": "Young Beninese who leave school face two doors: wage employment and non-wage work on their own account or in family enterprises. This paper asks how fast each door opens, for whom, and whether the second leads on to the first. Using the dated activity histories of 1,009 young people in the 2014 School-to-Work Transition Survey and the flexsurv framework for flexible parametric and multi-state survival models, I find that the hazard of entering first work is sharply front-loaded. It is close to 10 percent a month at exit from school, falls to about 1 percent a month by the end of the first year and then stays flat. A mixture cure model finds no evidence of a group that never enters work; after the first year, entry continues as a slow, steady trickle. Destination-specific models change the reading of gender and education. Women enter non-wage work about as fast as men, but their hazard of entering wage employment is roughly half of men’s, and close to a third of men’s among those with primary schooling or less. Vocational and university education multiply the wage-entry hazard by about eight while lowering, or leaving unchanged, entry into non-wage work, so for most qualifications education sorts young people between doors more than it speeds them through either one. Non-wage first work is rarely a stepping stone: the estimated monthly rate of moving on to a wage job is about 0.05 percent. The results point to policies that widen access to wage employment for women and that treat non-wage first jobs as destinations in their own right.",
-  "keywords": "school-to-work transition; youth employment; competing risks; multi-state models; flexible parametric survival; gender; Benin",
-  "jel": "J13, J16, J24, J46, J64, C41",
-  "doi": "10.5281/zenodo.25417109",
-  "theme": "jobs"
  },
  {
   "slug": "burundi-infrastructure-tax",
