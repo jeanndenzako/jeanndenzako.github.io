@@ -2,7 +2,8 @@
 
 Each brief gets an English page under /briefs/<slug>/ and a French page under
 /fr/notes/<slug_fr>/, with the summary, key messages, charts, a PDF download
-and link-preview tags for LinkedIn and X. Run after editing:
+and link-preview tags for LinkedIn and X. A brief published in one language only
+has just that language's entry, slug and PDF. Run after editing:
     python3 tools/build_briefs.py
 """
 from pathlib import Path
@@ -14,6 +15,27 @@ SITE = "https://jeanndenzako.github.io"
 NB = "\u00a0"
 
 BRIEFS = [
+    dict(  # French only: no "en" entry, slug or pdf_en
+        no="2027/01", date_fr="1er" + NB + "janvier 2027", iso="2027-01-01",
+        slug_fr="dette-interieure-burundi-2027",
+        pdf_fr="/fr/notes/PV-note-2027-01-dette-interieure-burundi.pdf", pages_fr=4,
+        fr=dict(
+            kicker='Dette publique · Burundi · Afrique de l’Est',
+            title='Burundi\xa0: une dette surtout intérieure, et ce que cela change',
+            lede='Les trois quarts de la dette publique du Burundi sont dus à des créanciers du pays. Le risque de change s’en trouve réduit, mais l’ajustement passe par l’inflation, les banques et le crédit. Or l’inflation, qui a fait baisser le ratio en 2025, ne jouera plus le même rôle.',
+            msgs=[
+                'Fin 2025, la dette intérieure représentait 74\xa0% de la dette publique, soit 30,9\xa0% du PIB. Les prêts de la banque centrale (BRB) en forment environ 45\xa0%.',
+                'Le ratio de dette a perdu 11,7 points de PIB en 2025, dont 8,7 dus aux taux réels négatifs. Sans cet effet, il ne baisserait presque pas en 2026.',
+                'L’État devra trouver 9,9\xa0% du PIB en 2026 et 11,6\xa0% en 2028. Sans la BRB, ce financement repose surtout sur les banques, dont 28\xa0% des actifs sont déjà des créances sur l’État.',
+                'Priorités\xa0: ne pas reprendre les avances de la BRB, allonger les échéances, tester la résistance des banques publiques et augmenter les recettes.',
+            ],
+            figs=[("fig1.png", 'Graphique 1. Dette publique du Burundi par créancier, fin 2025'),
+                  ("fig2.png", 'Graphique 2. Ce qui fait varier la dette publique, 2023-2031'),
+                  ("fig3.png", 'Graphique 3. Taux d’intérêt réel de la dette intérieure, 2023-2031'),
+                  ("fig4.png", 'Graphique 4. Besoin brut de financement de l’État, 2023-2031'),
+                  ("fig5.png", 'Graphique 5. Passifs éventuels et dette publique, 2025-2036')],
+        ),
+    ),
     dict(
         no="2026/02", date_en="27 December 2026", date_fr="27" + NB + "décembre 2026", iso="2026-12-27",
         slug="burundian-economy-six-charts-2026", slug_fr="economie-burundaise-six-graphiques-2026",
@@ -115,12 +137,12 @@ UI = {
     "en": dict(series="Policy brief", no="No.", by="Jean Ndenzako", km="Key messages",
                dl="Download the brief (PDF, {n} pages)", other="Lire en français", charts="Charts from the brief",
                home="/", homelab="Back to Policy Vector", share="Share:",
-               cite="Cite as: Ndenzako, J. (2026). {t}. Policy Vector Policy Brief No. {no}. {url}",
+               cite="Cite as: Ndenzako, J. ({y}). {t}. Policy Vector Policy Brief No. {no}. {url}",
                locale="en_CA"),
     "fr": dict(series="Note d’orientation", no="n°", by="Jean Ndenzako", km="Messages clés",
                dl="Télécharger la note (PDF, {n}" + NB + "pages)", other="Read in English", charts="Graphiques de la note",
                home="/fr/", homelab="Retour à Policy Vector", share="Partager" + NB + ":",
-               cite="Référence" + NB + ": Ndenzako, J. (2026). {t}. Policy Vector, note d’orientation n°" + NB + "{no}. {url}",
+               cite="Référence" + NB + ": Ndenzako, J. ({y}). {t}. Policy Vector, note d’orientation n°" + NB + "{no}. {url}",
                locale="fr_CA"),
 }
 
@@ -149,7 +171,11 @@ def page(b, lang):
     t, u = b[lang], UI[lang]
     other = "fr" if lang == "en" else "en"
     path = f"/briefs/{b['slug']}/" if lang == "en" else f"/fr/notes/{b['slug_fr']}/"
-    opath = f"/briefs/{b['slug']}/" if other == "en" else f"/fr/notes/{b['slug_fr']}/"
+    both = other in b  # False when the brief exists in one language only
+    opath = (f"/briefs/{b['slug']}/" if other == "en" else f"/fr/notes/{b['slug_fr']}/") if both else UI[other]["home"]
+    alternate = f'<link rel="alternate" hreflang="{other}" href="{SITE + opath}">\n' if both else ""
+    olabel = UI[lang]["other"] if both else {"en": "English", "fr": "Français"}[other]
+    obtn = f'\n  <a class="btn b" href="{opath}" hreflang="{other}">{olabel}</a>' if both else ""
     url = SITE + path
     pdf = b["pdf_" + lang]
     date = b["date_" + lang]
@@ -176,8 +202,7 @@ def page(b, lang):
 <meta name="description" content="{escape(desc)}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="{lang}" href="{url}">
-<link rel="alternate" hreflang="{other}" href="{SITE + opath}">
-<meta name="author" content="Jean Ndenzako">
+{alternate}<meta name="author" content="Jean Ndenzako">
 <meta name="citation_title" content="{escape(title_plain)}">
 <meta name="citation_author" content="Ndenzako, Jean">
 <meta name="citation_publication_date" content="{b['iso'].replace('-', '/')}">
@@ -211,7 +236,7 @@ def page(b, lang):
 <body>
 <header><div class="w">
  <a class="logo" href="{u['home']}" aria-label="The Policy Vector"><img src="/assets/logo-on-blue.svg" alt="" width="229" height="40"></a>
- <a class="l" href="{opath}" hreflang="{other}">{u['other']}</a>
+ <a class="l" href="{opath}" hreflang="{other}">{olabel}</a>
 </div></header>
 <main><div class="w">
  <div class="k">{escape(u['series'])} {u['no']}{NB}{b['no']} · {escape(t['kicker'])}</div>
@@ -219,8 +244,7 @@ def page(b, lang):
  <p class="lede">{escape(t['lede'])}</p>
  <div class="meta">{u['by']} · {date}</div>
  <div class="btns">
-  <a class="btn o" href="{pdf}" target="_blank" rel="noopener">{escape(u['dl'].format(n=b['pages_' + lang]))}</a>
-  <a class="btn b" href="{opath}" hreflang="{other}">{u['other']}</a>
+  <a class="btn o" href="{pdf}" target="_blank" rel="noopener">{escape(u['dl'].format(n=b['pages_' + lang]))}</a>{obtn}
  </div>
  <section class="km"><h2>{u['km']}</h2><ol>
 {msgs}
@@ -228,10 +252,10 @@ def page(b, lang):
  <h2 class="c">{u['charts']}</h2>
 {figs}
  <div class="share">{u['share']} <a href="{share_li}" target="_blank" rel="noopener">LinkedIn</a> · <a href="{share_x}" target="_blank" rel="noopener">X</a></div>
- <p class="cite">{escape(u['cite'].format(t=title_plain, no=b['no'], url=url))}</p>
+ <p class="cite">{escape(u['cite'].format(t=title_plain, no=b['no'], url=url, y=b['iso'][:4]))}</p>
  <p><a href="{u['home']}">← {u['homelab']}</a></p>
 </div></main>
-<footer><div class="w">© 2026 Jean Ndenzako · The Policy Vector</div></footer>
+<footer><div class="w">© {b['iso'][:4]} Jean Ndenzako · The Policy Vector</div></footer>
 </body>
 </html>
 """
@@ -239,6 +263,8 @@ def page(b, lang):
 
 for b in BRIEFS:
     for lang in ("en", "fr"):
+        if lang not in b:
+            continue
         out = ROOT / ("briefs/" + b["slug"] if lang == "en" else "fr/notes/" + b["slug_fr"]) / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(b, lang), encoding="utf-8")
