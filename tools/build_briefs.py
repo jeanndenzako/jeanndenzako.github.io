@@ -15,10 +15,27 @@ SITE = "https://jeanndenzako.github.io"
 NB = "\u00a0"
 
 BRIEFS = [
-    dict(  # French only: no "en" entry, slug or pdf_en
-        no="2027/01", date_fr="1er" + NB + "janvier 2027", iso="2027-01-01",
-        slug_fr="dette-interieure-burundi-2027",
+    dict(
+        no="2027/01", date_en="1 January 2027", date_fr="1er" + NB + "janvier 2027", iso="2027-01-01",
+        slug="burundi-domestic-debt-2027", slug_fr="dette-interieure-burundi-2027",
+        pdf_en="/briefs/PV-brief-2027-01-burundi-domestic-debt.pdf", pages_en=4,
         pdf_fr="/fr/notes/PV-note-2027-01-dette-interieure-burundi.pdf", pages_fr=4,
+        en=dict(
+            kicker='Public debt · Burundi · East Africa',
+            title='Burundi: a mostly domestic debt, and what that changes',
+            lede='Three quarters of Burundi’s public debt is owed to creditors inside the country. That limits currency risk, but shifts the adjustment to inflation, the banks and credit. And inflation, which brought the ratio down in 2025, will not do the same work again.',
+            msgs=[
+                'At end-2025, domestic debt was 74% of public debt, or 30.9% of GDP. Loans from the central bank (BRB) make up about 45% of it.',
+                'The debt ratio fell by 11.7 points of GDP in 2025, 8.7 of them due to negative real interest rates. Without that effect, it would barely fall in 2026.',
+                'The state must find 9.9% of GDP in 2026 and 11.6% in 2028. Without the BRB, this rests mainly on the banks, where claims on the state are already 28% of assets.',
+                'Priorities: no return to BRB advances, longer maturities, stress tests for state-owned banks, and higher revenue.',
+            ],
+            figs=[("fig1.png", 'Figure 1. Burundi’s public debt by creditor, end-2025'),
+                  ("fig2.png", 'Figure 2. What moves public debt, 2023–2031'),
+                  ("fig3.png", 'Figure 3. Real interest rate on domestic debt, 2023–2031'),
+                  ("fig4.png", 'Figure 4. Gross financing needs of the state, 2023–2031'),
+                  ("fig5.png", 'Figure 5. Contingent liabilities and public debt, 2025–2036')],
+        ),
         fr=dict(
             kicker='Dette publique · Burundi · Afrique de l’Est',
             title='Burundi\xa0: une dette surtout intérieure, et ce que cela change',
